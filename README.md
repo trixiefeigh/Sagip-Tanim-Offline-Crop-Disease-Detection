@@ -155,9 +155,8 @@ The confidence is the best match among the chosen crop's labels. It is not a mea
 
 | Name | Role | Main responsibilities |
 |---|---|---|
-| Trixie Feigh Sanchez | Project Leader | Planning, check-ins, communication with the instructor |
+| Trixie Feigh Sanchez | Project Leader, System/Design Lead | Planning, check-ins, Requirements, UML, class design, screens, communication with the instructor |
 | Jex Maralit | Lead Programmer | Java classes, model integration, OOP implementation |
-| Trixie Feigh Sanchez | System/Design Lead | Requirements, UML, class design, screens |
 | Kian Sacopon | Documentation | README, testing documentation, screenshots, disease content |
 
 Roles are not exclusive. Every member also contributes technical work.
