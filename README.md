@@ -196,7 +196,7 @@ public float getConfidence() { return confidence; }
  
 ```java
 private static final List<Crop> CROPS = Collections.unmodifiableList(
-        Arrays.asList(new Banana(), new Coconut(), new Corn(), new Rice(), new Sugarcane()));
+        Arrays.asList(new Banana(), new Coconut(), new Guava(), new Rice(), new Calamansi()));
 ```
  
 - **Hidden storage details.** `HistoryRepository` keeps its files and limits private. Other classes use `all()`, `add()`, and `clear()`.
@@ -226,9 +226,9 @@ public class Rice extends Crop {
 Crop (abstract)
 ├── Banana
 ├── Coconut
-├── Corn
+├── Guava
 ├── Rice
-└── Sugarcane
+└── Calamansi
  
 BaseClassifier (abstract, implements DiseaseClassifier)
 ├── OnnxDiseaseClassifier   (used by the application)
