@@ -2,7 +2,7 @@
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F4A28,100:7BA33F&height=220&section=header&text=Sagip%20Tanim&fontSize=70&fontColor=F5F8EC&fontAlignY=38&desc=Offline%20Crop%20Disease%20Detection&descSize=20&descAlignY=60" alt="Sagip Tanim: Offline Crop Disease Detection" width="100%">
  
-🌾 **Rice** &nbsp;&nbsp; 🥥 **Coconut** &nbsp;&nbsp; 🍠 **Kamote** &nbsp;&nbsp; 🍋 **Kalamansi** &nbsp;&nbsp; 🍌 **Banana**
+🌾 **Rice** &nbsp;&nbsp; 🥥 **Coconut** &nbsp;&nbsp; 🍈 **Guava** &nbsp;&nbsp; 🍋 **Kalamansi** &nbsp;&nbsp; 🍌 **Banana**
  
 [Overview](#overview) &nbsp;&bull;&nbsp; [Features](#vi-main-features) &nbsp;&bull;&nbsp; [OOP Concepts](#ix-oop-concepts-demonstrated) &nbsp;&bull;&nbsp; [How to Run](#x-instructions-for-running-the-program) &nbsp;&bull;&nbsp; [Team](#viii-team-members-and-roles)
  
@@ -12,7 +12,7 @@
  
 ## 🌿 Overview
  
-**Sagip Tanim** is an Android application that identifies probable crop diseases from leaf photographs through on-device image analysis. It reports a confidence level and recommends appropriate actions without requiring an internet connection. It supports rice, coconut, kamote, kalamansi, and banana, and was developed for OOP 101, 1st Semester AY 2026-2027.
+**Sagip Tanim** is an Android application that identifies probable crop diseases from leaf photographs through on-device image analysis. It reports a confidence level and recommends appropriate actions without requiring an internet connection. It supports rice, coconut, guava, kalamansi, and banana, and was developed for OOP 101, 1st Semester AY 2026-2027.
  
 <!-- To add a picture here: click this line in the GitHub editor, then drag and drop your Home screenshot -->
  
@@ -57,7 +57,7 @@ Sagip Tanim is a Java Android application for checking crop problems in the fiel
 
 Past scans are saved in **History**, and a **Crop Guide** lists the crops and diseases the app knows. The app works without internet and is available in English and Tagalog.
 
-Supported crops: **rice, coconut, kamote, kalamansi, and banana.**
+Supported crops: **rice, coconut, guava, kalamansi, and banana.**
 
 When the app is not sure, it says so.
 
@@ -75,7 +75,7 @@ Farmers often notice crop disease late and cannot easily tell which disease it i
 
 **Specific objectives:**
 
-1. Identify likely diseases of rice, coconut, kamote, kalamansi, and banana.
+1. Identify likely diseases of rice, coconut, guava, kalamansi, and banana.
 2. Show each result with a confidence level, and say "Not sure" when it is too low.
 3. Give the description, symptoms, and suggested actions.
 4. Keep an offline scan history and a crop and disease guide.
@@ -170,7 +170,7 @@ Roles are not exclusive. Every member also contributes technical work.
 |---|---|
 | **Abstraction** | `Crop`, `ScanResult`, and `BaseClassifier` are abstract classes. `DiseaseClassifier` and `ScanHistoryStore` are interfaces. |
 | **Encapsulation** | `Diagnosis`, `ScanRecord`, and `DiseaseInfo` use private final fields with getters. `Diagnosis` keeps confidence between 0 and 1. `DiagnosisPolicy` rejects invalid thresholds. |
-| **Inheritance** | `Rice`, `Coconut`, `Kamote`, `Kalamansi`, and `Banana` extend `Crop`. `OnnxDiseaseClassifier` and `MockClassifier` extend `BaseClassifier`. `HealthyResult`, `DiseaseResult`, `UnsureResult`, and `NotCropResult` extend `ScanResult`. |
+| **Inheritance** | `Rice`, `Coconut`, `Guava`, `Kalamansi`, and `Banana` extend `Crop`. `OnnxDiseaseClassifier` and `MockClassifier` extend `BaseClassifier`. `HealthyResult`, `DiseaseResult`, `UnsureResult`, and `NotCropResult` extend `ScanResult`. |
 | **Polymorphism** | Each result type answers the same calls (such as `getColorRes()` and `isSavedToHistory()`) differently. Screens use `DiseaseClassifier` without depending on the implementation. `classify()` is also overloaded. |
 
  
@@ -291,7 +291,7 @@ public abstract int getPhotoTipRes();
 Crop (abstract)
 ├── Rice
 ├── Coconut
-├── Kamote
+├── Guava
 ├── Kalamansi
 └── Banana
 
@@ -386,6 +386,14 @@ macOS or Linux:
 
 ### Acknowledgments
 
-- **Detection model:**
+- This project uses the open-source PyTorch Image Models (timm) library developed by Hugging Face.
+
+The library provides pretrained deep-learning architectures, including EfficientNet-B2, which serves as the foundation for our crop disease classification model.
+-
+- **Training model used: https://github.com/huggingface/pytorch-image-models**
+
+- License: Apache License 2.0
+
+We acknowledge and credit the original developers and contributors for their work.
 
 ---
