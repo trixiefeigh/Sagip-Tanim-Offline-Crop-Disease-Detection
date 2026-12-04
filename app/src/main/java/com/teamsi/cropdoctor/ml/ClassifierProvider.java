@@ -14,7 +14,6 @@ public final class ClassifierProvider {
             } catch (Exception e) {
                 throw new RuntimeException("Could not load the model", e);
             }
-            // Para bumalik sa pekeng resulta: instance = new MockClassifier();
         }
         return instance;
     }
