@@ -39,7 +39,7 @@
 - [XI. Sample Screenshots](#-xi-sample-screenshots)
 - [XII. Known Limitations](#-xii-known-limitations)
 - [XIII. Future Improvements](#-xiii-future-improvements)
-- [XIV. Acknowledgement](#-xiv-acknowledgement)
+- [XIV. Acknowledgements](#-xiv-acknowledgements)
 
 </details>
 
