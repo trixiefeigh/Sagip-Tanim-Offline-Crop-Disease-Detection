@@ -87,7 +87,7 @@ Farmers often notice crop disease late and cannot easily tell which disease it i
 ## 👩‍🌾 V. Target Users
 
 - **Primary:** small-scale farmers and agricultural workers in the Philippines with an Android phone (Android 7.0 or newer)
-- **Secondary:** agricultural extension workers
+- **Secondary:** agricultural extension workers, gardeners, and plant enthusiasts.
 
 ---
 
