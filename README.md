@@ -314,7 +314,7 @@ ScanResult (abstract)
 
 ## 🚀 X. Application
 
-Download: https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detection/releases/tag/v1.0.0
+Download: https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detection/releases
 
 ## 📸 XI. Sample Screenshots
 
