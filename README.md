@@ -65,7 +65,7 @@ When the app is not sure, it says so.
 
 ## ⚠️ III. Problem Being Addressed
 
-Farmers often notice crop disease late and cannot easily tell which disease it is. Experts and agriculture offices can be far away, and many farms have weak or no internet. By the time help arrives, the disease may have spread. Late or wrong treatment can reduce the harvest.
+Farmers often struggle to identify crop diseases due to limited access to experts, reliable information, and internet connectivity. Poor identification may lead to incorrect treatment and reduced harvests. Sagip Tanim provides offline disease identification through leaf photographs and suggested actions.
 
 ---
 
@@ -326,11 +326,6 @@ Download: https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detect
   <img src="https://github.com/user-attachments/assets/e1cce564-14a4-4f3c-bc99-ed4bab569057" width="18%" />
 </div>
 
-
-
-
-
-
 ---
 
 ## 🚧 XII. Known Limitations
@@ -340,9 +335,9 @@ Download: https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detect
 - If the wrong crop is chosen, the app may still answer with a disease of that crop.
 - The model may not reject every photo that is not a plant.
 - The confidence thresholds have not been tuned on a large set of photos.
-- Disease recommendations still need to be verified by an agriculturist. Status: 
+- Disease recommendations still need to be verified by an agriculturist. 
 - Tested on an OPPO A5i (Android 14).
-- Limited datasets
+- Limited training datasets may affect detection accuracy.
   
 ---
 
