@@ -35,7 +35,7 @@
 - [VII. Technologies Used](#️-vii-technologies-used)
 - [VIII. Team Members and Roles](#-viii-team-members-and-roles)
 - [IX. OOP Concepts Demonstrated](#-ix-oop-concepts-demonstrated)
-- [X. Instructions for Running the Program](#-x-instructions-for-running-the-program)
+- [X. Application](#-x-application)
 - [XI. Sample Screenshots](#-xi-sample-screenshots)
 - [XII. Known Limitations](#-xii-known-limitations)
 - [XIII. Future Improvements](#-xiii-future-improvements)
