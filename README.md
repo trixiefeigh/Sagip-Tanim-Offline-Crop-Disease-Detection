@@ -383,8 +383,11 @@ its license for applicable attribution and usage requirements.
 - https://www.kaggle.com/datasets/shuvokumarbasak4004/guava-leaf-disease-dataset-gldd?resource=download
 - https://universe.roboflow.com/banana-al4eq/banana-leaf-disease-qesr2/dataset/2/images
 - https://www.kaggle.com/datasets/nagabushan/coconut-tree-disease-dataset
+
+License: CC BY 4.0
+
 - https://www.kaggle.com/datasets/gettingintoml/zambali-rice-dataset-v3-1
 
-License: Apache License 2.0, CC BY 4.0
+License: Apache License 2.0
 
 ---
