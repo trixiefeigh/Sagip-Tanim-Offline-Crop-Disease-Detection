@@ -55,7 +55,7 @@
 
 Sagip Tanim is a Java Android application for checking crop problems in the field. The farmer chooses a crop, then takes or picks a photo of a leaf. A detection model running on the phone identifies the most likely disease of that crop, shows its confidence level, and suggests what to do.
 
-Past scans are saved in **History**, and a **Crop Guide** lists the crops and diseases the app knows. The app works without internet and is available in English and Tagalog.
+Past scans are saved in **History**, and a **Crop Guide** lists the crops and diseases the app knows. The app works without internet and is available in English and Filipino.
 
 Supported crops: **rice, coconut, guava, kalamansi, and banana.**
 
@@ -104,7 +104,7 @@ Farmers often notice crop disease late and cannot easily tell which disease it i
 | Photo tips | Warns about dark, too bright, or small photos. |
 | History | Saved scans with photos and dates, stored on the phone. |
 | Crop Guide | Lists the crops and their diseases. |
-| Settings | English or Tagalog, and credits. |
+| Settings | English or Filipino, and credits. |
 
 ### How It Works
 
