@@ -336,7 +336,7 @@ Download: https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detect
 
 ## 🔭 XIII. Future Improvements
 
-- Train the model with more field photos and better rejection of non-crop images
+- Train the model with more field photos and better accuracy
 - Add blur detection to the photo tips
 - Add reminders to re-scan a plant after treatment
 - Add more crops and diseases
