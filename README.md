@@ -386,14 +386,36 @@ macOS or Linux:
 
 ### Acknowledgments
 
-- This project uses the open-source PyTorch Image Models (timm) library developed by Hugging Face.
+## Training Model
+This project utilizes the open-source PyTorch Image Models
+(timm) library
+developed by Hugging Face.
 
-The library provides pretrained deep-learning architectures, including EfficientNet-B2, which serves as the foundation for our crop disease classification model.
--
-- **Training model used: https://github.com/huggingface/pytorch-image-models**
+The library provides pretrained deep-learning architectures, including
+EfficientNet-B2, which serves as the foundation for our crop disease
+detection and classification model.
 
-- License: Apache License 2.0
+We gratefully acknowledge the original developers and contributors for
+their work and contributions to the open-source community.
 
-We acknowledge and credit the original developers and contributors for their work.
+Original Repository: https://github.com/huggingface/pytorch-image-models
 
+License: Apache License 2.0
+#Modifications
+The original library is used as a foundation for this project. The model
+configuration, training, fine-tuning, and crop disease classification
+workflows have been adapted for our specific application.
+
+All original work and components remain credited to their respective
+authors and contributors. Please refer to the original repository and
+its license for applicable attribution and usage requirements.
+
+## Datasets
+- https://universe.roboflow.com/calamansi-disease/calamansi-leaves/dataset/2
+- https://www.kaggle.com/datasets/shuvokumarbasak4004/guava-leaf-disease-dataset-gldd?resource=download
+- https://universe.roboflow.com/banana-al4eq/banana-leaf-disease-qesr2/dataset/2/images
+- https://www.kaggle.com/datasets/nagabushan/coconut-tree-disease-dataset
+- https://www.kaggle.com/datasets/gettingintoml/zambali-rice-dataset-v3-1
+
+License: Apache License 2.0, CC BY 4.0
 ---
