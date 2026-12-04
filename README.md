@@ -401,7 +401,9 @@ their work and contributions to the open-source community.
 Original Repository: https://github.com/huggingface/pytorch-image-models
 
 License: Apache License 2.0
-#Modifications
+
+# Modifications
+
 The original library is used as a foundation for this project. The model
 configuration, training, fine-tuning, and crop disease classification
 workflows have been adapted for our specific application.
