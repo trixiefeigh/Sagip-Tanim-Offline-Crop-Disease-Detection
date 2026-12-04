@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Motion tokens (ms). Press feedback is instant-in, slower-out. -->
+    <integer name="cd_motion_press_down">100</integer>
+    <integer name="cd_motion_press_up">160</integer>
+    <integer name="cd_motion_enter">280</integer>
+    <integer name="cd_motion_exit">200</integer>
+    <integer name="cd_motion_stagger">45</integer>
+    <integer name="cd_motion_count_up">800</integer>
+</resources>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ================= BUTTONS ================= -->
+    <style name="Widget.CropDoctor.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/cd_btn_primary_bg</item>
+        <item name="android:textColor">@color/cd_btn_primary_text</item>
+        <item name="cornerRadius">@dimen/cd_radius_button</item>
+        <item name="android:minHeight">@dimen/cd_button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/jost</item>
+        <item name="iconTint">@color/cd_btn_primary_text</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">12dp</item>
+        <item name="rippleColor">@color/cd_ripple_dark</item>
+    </style>
+
+    <style name="Widget.CropDoctor.Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/cd_forest</item>
+        <item name="strokeColor">@color/cd_forest</item>
+        <item name="strokeWidth">@dimen/cd_stroke_strong</item>
+        <item name="cornerRadius">@dimen/cd_radius_button</item>
+        <item name="android:minHeight">@dimen/cd_button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/jost</item>
+        <item name="iconTint">@color/cd_forest</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">12dp</item>
+        <item name="rippleColor">@color/cd_ripple_dark</item>
+    </style>
+
+    <!-- NEW: quieter secondary action -->
+    <style name="Widget.CropDoctor.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/cd_lime_soft</item>
+        <item name="android:textColor">@color/cd_forest_deep</item>
+        <item name="cornerRadius">@dimen/cd_radius_button</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/jost</item>
+        <item name="iconTint">@color/cd_forest_deep</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">10dp</item>
+        <item name="rippleColor">@color/cd_ripple_dark</item>
+    </style>
+
+    <!-- NEW: tertiary action (e.g. Skip, Learn more) -->
+    <style name="Widget.CropDoctor.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/cd_forest</item>
+        <item name="android:minHeight">@dimen/cd_touch_min</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/jost</item>
+        <item name="rippleColor">@color/cd_ripple_dark</item>
+    </style>
+
+    <!-- ================= CARDS =================
+         Level 1 raised  : Card           (2dp + hairline, green-tinted shadow)
+         Level 0 flat    : Card.Flat      (hairline only)
+         Level 0 tonal   : Card.Tonal     (lime wash, no border)  -> tips / info
+         Level 0 pastel  : Card.Pastel    (set app:cardBackgroundColor to a pastel_*)
+         Level 2 float   : Card.Floating  (6dp, no border)        -> overlaps hero -->
+    <style name="Widget.CropDoctor.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/cd_surface</item>
+        <item name="cardCornerRadius">@dimen/cd_radius_lg</item>
+        <item name="cardElevation">@dimen/cd_elev_raised</item>
+        <item name="strokeColor">@color/cd_line</item>
+        <item name="strokeWidth">@dimen/cd_stroke_hairline</item>
+        <item name="rippleColor">@color/cd_ripple_dark</item>
+        <item name="android:outlineSpotShadowColor" tools:targetApi="28">@color/cd_forest_deep</item>
+        <item name="android:outlineAmbientShadowColor" tools:targetApi="28">@color/cd_forest_deep</item>
+    </style>
+
+    <style name="Widget.CropDoctor.Card.Flat">
+        <item name="cardElevation">@dimen/cd_elev_flat</item>
+    </style>
+
+    <style name="Widget.CropDoctor.Card.Tonal">
+        <item name="cardBackgroundColor">@color/cd_lime_wash</item>
+        <item name="cardElevation">@dimen/cd_elev_flat</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.CropDoctor.Card.Pastel">
+        <item name="cardElevation">@dimen/cd_elev_flat</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.CropDoctor.Card.Floating">
+        <item name="cardElevation">@dimen/cd_elev_floating</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- ================= CHIPS ================= -->
+    <style name="TextAppearance.CropDoctor.Chip" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/jost</item>
+    </style>
+
+    <style name="Widget.CropDoctor.Chip.Choice" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/cd_chip_bg</item>
+        <item name="chipStrokeColor">@color/cd_chip_stroke</item>
+        <item name="chipStrokeWidth">@dimen/cd_stroke_strong</item>
+        <item name="android:textColor">@color/cd_chip_text</item>
+        <item name="android:textAppearance">@style/TextAppearance.CropDoctor.Chip</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@color/cd_ripple_dark</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.CropDoctor.Pill</item>
+    </style>
+
+    <!-- ================= TYPE (Jost) =================
+         Display 36 / Title 28 / Heading 20 / Subheading 17 / Body 16 / Small 14 / Caption 13 -->
+    <style name="Cd.Text" parent="">
+        <item name="android:textColor">@color/cd_text</item>
+        <item name="android:fontFamily">@font/jost</item>
+    </style>
+
+    <style name="Cd.Text.Display" parent="Cd.Text">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Cd.Text.Title" parent="Cd.Text">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Cd.Text.Heading" parent="Cd.Text">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Cd.Text.Subheading" parent="Cd.Text">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Cd.Text.Body" parent="Cd.Text">
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <style name="Cd.Text.BodySmall" parent="Cd.Text">
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="Cd.Text.Muted" parent="Cd.Text">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/cd_text_muted</item>
+    </style>
+
+    <style name="Cd.Text.Caption" parent="Cd.Text">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/cd_text_muted</item>
+    </style>
+
+    <style name="Cd.Text.Label" parent="Cd.Text">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Cd.Text.Tip" parent="Cd.Text">
+        <item name="android:textSize">15sp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:drawableTint">@color/cd_forest</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+
+    <!-- On the green hero (white text) -->
+    <style name="Cd.Text.Hero" parent="Cd.Text">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Cd.Text.Hero.Display" parent="Cd.Text.Hero">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Cd.Text.Hero.Title" parent="Cd.Text.Hero">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Cd.Text.Hero.Subtitle" parent="Cd.Text.Hero">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/cd_on_hero_muted</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+</resources>

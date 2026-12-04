@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ===== Greens: the brand ramp (dark -> light) ===== -->
+    <color name="cd_forest_deep">#1E3419</color>   <!-- NEW: pressed states, deepest hero stop -->
+    <color name="cd_forest">#2F4A27</color>        <!-- primary -->
+    <color name="cd_leaf">#4A6B3A</color>
+    <color name="cd_moss">#5E8244</color>
+    <color name="cd_lime">#A8C84B</color>          <!-- accent / main action -->
+    <color name="cd_lime_light">#B9D662</color>    <!-- NEW: top of lime gradients -->
+    <color name="cd_lime_soft">#E6EFC8</color>
+    <color name="cd_lime_wash">#F0F5DC</color>     <!-- NEW: tonal cards, tips -->
+
+    <!-- ===== Earth (secondary warmth) ===== -->
+    <color name="cd_soil">#7A5A3A</color>          <!-- NEW: tertiary accent -->
+    <color name="cd_cream">#F4EFD9</color>
+
+    <!-- ===== Surfaces & text ===== -->
+    <color name="cd_background">#F5F7EC</color>
+    <color name="cd_surface">#FFFFFFFF</color>               <!-- NEW: cards -->
+    <color name="cd_surface_variant">#EDF1E1</color>         <!-- NEW: inputs, tracks -->
+    <color name="cd_text">#1E2D1A</color>
+    <color name="cd_text_muted">#5A6A50</color>
+    <color name="cd_line">#E1E6D3</color>
+    <color name="cd_line_strong">#C9D2B6</color>             <!-- NEW: chip / outline borders -->
+
+    <!-- ===== Diagnosis status (always pair with icon + label, never color alone) ===== -->
+    <color name="cd_healthy">#3E7D32</color>
+    <color name="cd_danger">#B5452F</color>
+    <color name="cd_warning">#B37400</color>
+    <color name="cd_neutral">#6B7266</color>
+
+    <color name="cd_healthy_soft">#E0EFDB</color>
+    <color name="cd_danger_soft">#F9E3DD</color>
+    <color name="cd_warning_soft">#F9EBC9</color>
+    <color name="cd_neutral_soft">#ECEEE6</color>
+
+    <color name="cd_healthy_ink">#245C1B</color>             <!-- text on *_soft -->
+    <color name="cd_danger_ink">#8A2E1B</color>
+    <color name="cd_warning_ink">#7A4F00</color>
+
+    <!-- ===== Overlays on the green hero ===== -->
+    <color name="cd_scan_dim">#4D2F4A27</color>
+    <color name="cd_scrim_white">#33FFFFFF</color>
+    <color name="cd_white_soft">#B3FFFFFF</color>
+    <color name="cd_white_10">#1AFFFFFF</color>              <!-- NEW -->
+    <color name="cd_white_30">#4DFFFFFF</color>              <!-- NEW -->
+    <color name="cd_on_hero_muted">#D9FFFFFF</color>         <!-- NEW: subtitle on hero -->
+    <color name="cd_hero_glow">#29A8C84B</color>             <!-- NEW: sunlight glow -->
+    <color name="cd_ridge">#33A8C84B</color>                 <!-- NEW: back ridge in wave -->
+    <color name="cd_lime_clear">#00A8C84B</color>            <!-- NEW: transparent lime -->
+
+    <!-- ===== Interaction ===== -->
+    <color name="cd_ripple_dark">#1F2F4A27</color>           <!-- NEW -->
+    <color name="cd_disabled_bg">#E4E9D8</color>             <!-- NEW -->
+    <color name="cd_disabled_text">#8C9983</color>           <!-- NEW -->
+
+    <!-- ===== Crop pastels ===== -->
+    <color name="pastel_lime">#E3EFC6</color>
+    <color name="pastel_peach">#F6E3D4</color>
+    <color name="pastel_lavender">#E6E3F3</color>
+    <color name="pastel_pink">#F7E0E4</color>
+    <color name="pastel_mint">#DCEBE2</color>
+</resources>

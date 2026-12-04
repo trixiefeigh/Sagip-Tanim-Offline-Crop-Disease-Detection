@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale (4dp grid) -->
+    <dimen name="cd_space_2xs">4dp</dimen>
+    <dimen name="cd_space_xs">8dp</dimen>
+    <dimen name="cd_space_sm">12dp</dimen>
+    <dimen name="cd_space_md">16dp</dimen>
+    <dimen name="cd_space_lg">20dp</dimen>
+    <dimen name="cd_space_xl">24dp</dimen>
+    <dimen name="cd_space_2xl">32dp</dimen>
+    <dimen name="cd_space_3xl">40dp</dimen>
+    <dimen name="cd_space_4xl">48dp</dimen>
+
+    <!-- Layout roles -->
+    <dimen name="cd_gutter">20dp</dimen>
+    <dimen name="cd_card_padding">16dp</dimen>
+    <dimen name="cd_section_gap">24dp</dimen>
+    <dimen name="cd_item_gap">12dp</dimen>
+    <dimen name="cd_shadow_room">8dp</dimen> <!-- padding around cards so shadows are never cut -->
+
+    <!-- Corner radii -->
+    <dimen name="cd_radius_xs">8dp</dimen>
+    <dimen name="cd_radius_sm">12dp</dimen>
+    <dimen name="cd_radius_md">16dp</dimen>
+    <dimen name="cd_radius_lg">24dp</dimen>
+    <dimen name="cd_radius_xl">28dp</dimen>
+    <dimen name="cd_radius_button">36dp</dimen>
+
+    <!-- Elevation & strokes -->
+    <dimen name="cd_elev_flat">0dp</dimen>
+    <dimen name="cd_elev_raised">2dp</dimen>
+    <dimen name="cd_elev_floating">6dp</dimen>
+    <dimen name="cd_stroke_hairline">1dp</dimen>
+    <dimen name="cd_stroke_strong">1.5dp</dimen>
+
+    <!-- Sizes -->
+    <dimen name="cd_touch_min">48dp</dimen>
+    <dimen name="cd_button_height">60dp</dimen>
+    <dimen name="cd_icon_sm">20dp</dimen>
+    <dimen name="cd_icon_md">24dp</dimen>
+    <dimen name="cd_icon_lg">32dp</dimen>
+    <dimen name="cd_icon_circle_sm">40dp</dimen>
+    <dimen name="cd_icon_circle_md">48dp</dimen>
+    <dimen name="cd_icon_circle_lg">56dp</dimen>
+    <dimen name="cd_icon_circle_xl">72dp</dimen>
+</resources>

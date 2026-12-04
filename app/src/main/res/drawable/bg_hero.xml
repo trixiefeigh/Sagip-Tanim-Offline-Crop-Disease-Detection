@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base: deep forest to leaf, top-left to bottom-right -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="@color/cd_forest_deep"
+                android:centerColor="@color/cd_forest"
+                android:endColor="@color/cd_leaf" />
+        </shape>
+    </item>
+    <!-- Sunlight glow behind the leaf watermark (top-right) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.88"
+                android:centerY="0.12"
+                android:gradientRadius="90%"
+                android:startColor="@color/cd_hero_glow"
+                android:endColor="@color/cd_lime_clear" />
+        </shape>
+    </item>
+</layer-list>

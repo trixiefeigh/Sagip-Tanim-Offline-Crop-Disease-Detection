@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.MyApplication" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/cd_forest</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/cd_lime</item>
+        <item name="colorOnSecondary">@color/cd_text</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/cd_text</item>
+        <item name="android:colorBackground">@color/cd_background</item>
+        <item name="android:windowBackground">@color/cd_background</item>
+        <item name="android:textColorPrimary">@color/cd_text</item>
+        <item name="android:textColorSecondary">@color/cd_text_muted</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="fontFamily">@font/jost</item>
+        <item name="android:fontFamily">@font/jost</item>
+    </style>
+</resources>

@@ -1,0 +1,25 @@
+{
+  "image_size": 288,
+  "resize_shorter_side_to": 328,
+  "then": "center crop to image_size x image_size",
+  "color_order": "RGB",
+  "layout": "NCHW float32 [1,3,H,W]",
+  "pixel_scale": "divide pixels by 255 (0..1), then (value - mean) / std per channel",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "input_name": "image",
+  "output_name": "logits",
+  "output_note": "apply softmax to get probabilities; index matches classes.json",
+  "crop_decision": "for each crop add up the probabilities of all its classes; the crop with the biggest total wins, then pick the best disease inside that crop. If the winning crop is Other, show 'Not a recognized crop'.",
+  "not_sure_crop_below": 0.6,
+  "not_sure_disease_below": 0.5,
+  "not_a_crop_label": "Other___Not_a_crop"
+}

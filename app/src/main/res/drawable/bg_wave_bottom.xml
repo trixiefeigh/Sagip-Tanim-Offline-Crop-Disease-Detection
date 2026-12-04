@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="32dp"
+    android:viewportWidth="360"
+    android:viewportHeight="32">
+    <!-- Back ridge: faint lime, gives the edge depth like a distant field row -->
+    <path
+        android:fillColor="@color/cd_ridge"
+        android:pathData="M0,32 L0,10 C50,0 100,2 150,8 C210,16 260,10 310,3 C330,0 345,2 360,5 L360,32 Z" />
+    <!-- Front wave: page background, smoother and shallower than before -->
+    <path
+        android:fillColor="@color/cd_background"
+        android:pathData="M0,32 L0,16 C45,4 90,4 140,12 C190,20 240,24 290,16 C320,11 342,8 360,8 L360,32 Z" />
+</vector>

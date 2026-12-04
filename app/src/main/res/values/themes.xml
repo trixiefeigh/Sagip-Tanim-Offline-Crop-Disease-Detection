@@ -1,0 +1,76 @@
+<resources>
+    <style name="Theme.MyApplication" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Brand -->
+        <item name="colorPrimary">@color/cd_forest</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/cd_lime_soft</item>
+        <item name="colorOnPrimaryContainer">@color/cd_forest_deep</item>
+        <item name="colorSecondary">@color/cd_lime</item>
+        <item name="colorOnSecondary">@color/cd_text</item>
+        <item name="colorSecondaryContainer">@color/cd_lime_soft</item>
+        <item name="colorOnSecondaryContainer">@color/cd_forest_deep</item>
+        <item name="colorTertiary">@color/cd_soil</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/pastel_peach</item>
+        <item name="colorOnTertiaryContainer">@color/cd_soil</item>
+        <item name="colorError">@color/cd_danger</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/cd_danger_soft</item>
+        <item name="colorOnErrorContainer">@color/cd_danger_ink</item>
+
+        <!-- Surfaces: white cards, no grey Material tint -->
+        <item name="colorSurface">@color/cd_surface</item>
+        <item name="colorOnSurface">@color/cd_text</item>
+        <item name="colorSurfaceVariant">@color/cd_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/cd_text_muted</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="android:colorBackground">@color/cd_background</item>
+        <item name="android:windowBackground">@color/cd_background</item>
+        <!-- Optional (Material 1.10+): uncomment if your Material version has these attrs
+        <item name="colorSurfaceContainerLowest">@color/cd_surface</item>
+        <item name="colorSurfaceContainerLow">@color/cd_surface</item>
+        <item name="colorSurfaceContainer">@color/cd_surface_variant</item>
+        <item name="colorSurfaceContainerHigh">@color/cd_surface_variant</item>
+        <item name="colorSurfaceContainerHighest">@color/cd_surface_variant</item>
+        -->
+
+        <!-- Text & system bars -->
+        <item name="android:textColorPrimary">@color/cd_text</item>
+        <item name="android:textColorSecondary">@color/cd_text_muted</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Interaction -->
+        <item name="colorControlHighlight">@color/cd_ripple_dark</item>
+        <item name="colorControlActivated">@color/cd_forest</item>
+
+        <!-- Type -->
+        <item name="fontFamily">@font/jost</item>
+        <item name="android:fontFamily">@font/jost</item>
+
+        <!-- Shape: pill controls, 24dp cards, 28dp sheets/dialogs -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.CropDoctor.Pill</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.CropDoctor.Card</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.CropDoctor.Sheet</item>
+
+        <!-- Defaults: every MaterialCardView / Chip picks these up automatically -->
+        <item name="materialCardViewStyle">@style/Widget.CropDoctor.Card</item>
+        <item name="chipStyle">@style/Widget.CropDoctor.Chip.Choice</item>
+    </style>
+
+    <style name="ShapeAppearance.CropDoctor.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.CropDoctor.Card" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/cd_radius_lg</item>
+    </style>
+
+    <style name="ShapeAppearance.CropDoctor.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/cd_radius_xl</item>
+    </style>
+</resources>

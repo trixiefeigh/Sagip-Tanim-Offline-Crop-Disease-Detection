@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cd_background"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <include layout="@layout/view_hero_header" />
+
+        <LinearLayout
+            android:id="@+id/listContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-40dp"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingBottom="4dp"
+            android:paddingEnd="@dimen/cd_gutter"
+            android:paddingStart="@dimen/cd_gutter" />
+
+        <!-- marginTop 56dp cancels the -40dp list overlap above, so the empty state
+             sits clear of the wave instead of touching it -->
+        <LinearLayout
+            android:id="@+id/emptyState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="56dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingEnd="@dimen/cd_space_2xl"
+            android:paddingStart="@dimen/cd_space_2xl"
+            android:visibility="gone">
+
+            <FrameLayout
+                android:id="@+id/emptyIcon"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="@drawable/bg_icon_circle_soft">
+
+                <ImageView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_leaf"
+                    app:tint="@color/cd_leaf" />
+            </FrameLayout>
+
+            <TextView
+                style="@style/Cd.Text.Heading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/cd_space_lg"
+                android:text="@string/history_empty_title"
+                android:textSize="22sp" />
+
+            <TextView
+                style="@style/Cd.Text.Muted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="@string/history_empty_message"
+                android:textSize="15sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEmptyScan"
+                style="@style/Widget.CropDoctor.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:layout_marginTop="28dp"
+                android:text="@string/btn_scan"
+                app:icon="@drawable/ic_camera"
+                app:iconSize="26dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

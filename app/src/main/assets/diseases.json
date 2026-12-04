@@ -1,0 +1,1169 @@
+{
+ "Banana___Cordana": {
+  "name": "Cordana Leaf Spot",
+  "crop": "Banana",
+  "description": "A fungal leaf disease that causes spots and damage to banana leaves.",
+  "symptoms": [
+   "Brown or dark leaf spots",
+   "Yellowing around lesions",
+   "Drying of leaf tissue"
+  ],
+  "management": [
+   "Consider removing severely affected leaves",
+   "It is recommended to keep proper spacing between plants",
+   "You may try to avoid prolonged leaf wetness",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Batik sa Dahon na Cordana",
+  "description_fil": "Sakit sa dahon na dulot ng fungus na nagdudulot ng mga batik at sira sa dahon ng saging.",
+  "symptoms_fil": [
+   "Kayumanggi o maitim na batik sa dahon",
+   "Paninilaw sa paligid ng sugat",
+   "Pagkatuyo ng bahagi ng dahon"
+  ],
+  "management_fil": [
+   "Pag-isipang alisin ang mga dahong malala ang sira",
+   "Mainam na panatilihin ang tamang agwat ng mga tanim",
+   "Maaari ninyong iwasang matagal na basa ang mga dahon",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Banana___Healthy": {
+  "name": "Healthy Banana",
+  "crop": "Banana",
+  "description": "The banana plant shows no obvious visible signs of disease.",
+  "symptoms": [
+   "Green leaves",
+   "Normal plant growth",
+   "No visible disease lesions"
+  ],
+  "management": [
+   "Consider maintaining balanced nutrition",
+   "It is recommended to water appropriately",
+   "You may continue to monitor regularly for disease"
+  ],
+  "name_fil": "Malusog na Saging",
+  "description_fil": "Walang kitang palatandaan ng sakit ang tanim na saging.",
+  "symptoms_fil": [
+   "Luntiang mga dahon",
+   "Normal na paglaki ng tanim",
+   "Walang kitang sugat o batik ng sakit"
+  ],
+  "management_fil": [
+   "Pag-isipang panatilihin ang balanseng sustansya",
+   "Mainam na diligan nang tama",
+   "Patuloy na bantayan kung may sakit"
+  ]
+ },
+ "Banana___Pestalotiopsis": {
+  "name": "Pestalotiopsis Leaf Spot",
+  "crop": "Banana",
+  "description": "A fungal disease that causes leaf lesions and can damage banana foliage.",
+  "symptoms": [
+   "Brown spots on leaves",
+   "Dark lesions with yellow margins",
+   "Leaf drying"
+  ],
+  "management": [
+   "Consider removing infected plant material",
+   "It is recommended to improve air circulation",
+   "You may try to avoid excessive moisture on leaves",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Batik sa Dahon na Pestalotiopsis",
+  "description_fil": "Sakit na dulot ng fungus na nagdudulot ng sugat sa dahon at maaaring sumira sa mga dahon ng saging.",
+  "symptoms_fil": [
+   "Kayumangging batik sa mga dahon",
+   "Maitim na sugat na may dilaw na gilid",
+   "Pagkatuyo ng dahon"
+  ],
+  "management_fil": [
+   "Pag-isipang alisin ang mga bahaging may impeksyon",
+   "Mainam na pagandahin ang daloy ng hangin",
+   "Maaari ninyong iwasan ang sobrang basa sa mga dahon",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Banana___Sigatoka": {
+  "name": "Sigatoka Leaf Disease",
+  "crop": "Banana",
+  "description": "A fungal leaf disease that reduces healthy leaf area and may affect fruit production.",
+  "symptoms": [
+   "Small yellowish spots on the 3rd or 4th leaf",
+   "Spots darken and kill the leaf blade",
+   "Weaker plants and poorer fruit"
+  ],
+  "management": [
+   "Remove sources of infection such as diseased leaves",
+   "Keep proper plant spacing and population",
+   "Maintain drainage canals",
+   "Fertilize the plants properly",
+   "Ask about suitable fungicide spraying",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Sakit na Sigatoka",
+  "description_fil": "Sakit sa dahon na dulot ng fungus na nagpapaliit sa malusog na bahagi ng dahon at maaaring makaapekto sa bunga.",
+  "symptoms_fil": [
+   "Maliliit na madilaw na batik sa ika-3 o ika-4 na dahon",
+   "Umiitim ang batik at namamatay ang dahon",
+   "Mahinang tanim at mababang uri ng bunga"
+  ],
+  "management_fil": [
+   "Alisin ang pinagmumulan ng sakit gaya ng may sakit na dahon",
+   "Panatilihin ang tamang agwat at dami ng tanim",
+   "Panatilihing maayos ang mga kanal",
+   "Abonohan nang tama ang tanim",
+   "Magtanong tungkol sa angkop na fungicide",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: Department of Agriculture (Saba Banana Production Guide)",
+  "source_fil": "Batayan: Department of Agriculture (Saba Banana Production Guide)"
+ },
+ "Calamansi___Black_Spot": {
+  "name": "Citrus Black Spot",
+  "crop": "Calamansi",
+  "description": "A fungal disease that mainly marks the fruit rind, especially in warm, wet weather.",
+  "symptoms": [
+   "Dark sunken spots on the fruit rind",
+   "Cracked or hard spots, often on the sunny side",
+   "Early fruit drop when severe"
+  ],
+  "management": [
+   "Clear fallen leaves under the tree",
+   "Remove and properly dispose of infected fruit and leaves",
+   "Prune to improve sunlight and airflow",
+   "Ask about a suitable copper fungicide",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Citrus Black Spot (Itim na Batik)",
+  "description_fil": "Sakit na dulot ng fungus na karaniwang nagmamarka sa balat ng bunga, lalo na kapag mainit at maulan.",
+  "symptoms_fil": [
+   "Maitim at lubog na batik sa balat ng bunga",
+   "Matigas o bitak na batik, madalas sa bahaging naaarawan",
+   "Maagang pagkalaglag ng bunga kapag malala"
+  ],
+  "management_fil": [
+   "Linisin ang mga nalaglag na dahon sa ilalim ng puno",
+   "Alisin at itapon nang maayos ang mga bunga at dahong may impeksyon",
+   "Magpungos para gumanda ang liwanag at daloy ng hangin",
+   "Magtanong tungkol sa angkop na copper fungicide",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Calamansi___Canker": {
+  "name": "Citrus Canker",
+  "crop": "Calamansi",
+  "description": "A bacterial disease that causes raised, rough lesions and spreads with wind-blown rain.",
+  "symptoms": [
+   "Raised spots with oily-looking edges",
+   "Found on leaves, twigs, branches and fruit",
+   "Raised rough areas on fruit"
+  ],
+  "management": [
+   "Burn severely infected trees if advised",
+   "Keep the farm clean and tools sanitized",
+   "Ask about copper-based sprays",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Citrus Canker",
+  "description_fil": "Sakit na dulot ng bakterya na nagdudulot ng nakaumbok at magaspang na sugat at kumakalat sa ulan na may hangin.",
+  "symptoms_fil": [
+   "Nakaumbok na batik na parang malangis ang gilid",
+   "Nasa dahon, sanga at bunga",
+   "Magaspang at nakaumbok na bahagi sa bunga"
+  ],
+  "management_fil": [
+   "Sunugin ang malalang may sakit na puno kung ipinayo",
+   "Panatilihing malinis ang taniman at mga gamit",
+   "Magtanong tungkol sa copper-based na spray",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: Department of Agriculture",
+  "source_fil": "Batayan: Department of Agriculture"
+ },
+ "Calamansi___Greening": {
+  "name": "Citrus Greening (Huanglongbing)",
+  "crop": "Calamansi",
+  "description": "A serious bacterial disease spread by the citrus psyllid insect. It has no known cure.",
+  "symptoms": [
+   "Small, upright leaves",
+   "Leathery, rolled, dull yellow-green leaves",
+   "Yellowing along midribs and dying branches"
+  ],
+  "management": [
+   "Report suspected trees to your agriculture office",
+   "Remove confirmed infected plants",
+   "Use disease-free planting material",
+   "Control the psyllid insect that spreads it",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Citrus Greening (Huanglongbing)",
+  "description_fil": "Malubhang sakit na dulot ng bakterya at naikakalat ng insektong citrus psyllid. Wala itong kilalang lunas.",
+  "symptoms_fil": [
+   "Maliliit at nakatayong dahon",
+   "Makunat, nakarolyo at maputlang dilaw-berdeng dahon",
+   "Paninilaw sa gitnang ugat at namamatay na sanga"
+  ],
+  "management_fil": [
+   "I-report ang pinaghihinalaang puno sa tanggapan ng agrikultura",
+   "Alisin ang kumpirmadong may sakit",
+   "Gumamit ng pananim na walang sakit",
+   "Kontrolin ang psyllid na nagkakalat nito",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: Department of Agriculture, Cagayan Valley (citrus guide)",
+  "source_fil": "Batayan: Department of Agriculture, Cagayan Valley (citrus guide)"
+ },
+ "Calamansi___Healthy": {
+  "name": "Healthy Calamansi",
+  "crop": "Calamansi",
+  "description": "The calamansi plant shows no obvious signs of disease.",
+  "symptoms": [
+   "Evenly green leaves",
+   "Normal growth",
+   "No visible spots or mines"
+  ],
+  "management": [
+   "Keep watering and fertilizing properly",
+   "Check new leaves regularly"
+  ],
+  "name_fil": "Malusog na Calamansi",
+  "description_fil": "Walang kitang palatandaan ng sakit ang calamansi.",
+  "symptoms_fil": [
+   "Pantay na luntiang dahon",
+   "Normal na paglaki",
+   "Walang kitang batik o guhit ng peste"
+  ],
+  "management_fil": [
+   "Ipagpatuloy ang tamang pagdidilig at pag-aabono",
+   "Regular na suriin ang mga bagong dahon"
+  ]
+ },
+ "Calamansi___Leaf_Miner": {
+  "name": "Citrus Leaf Miner",
+  "crop": "Calamansi",
+  "description": "Damage from the larva of a tiny moth that tunnels inside young leaves.",
+  "symptoms": [
+   "Silvery winding trails on leaves",
+   "Curled or distorted young leaves",
+   "Leaf drop when severe"
+  ],
+  "management": [
+   "Check new growth often",
+   "Remove badly affected young leaves on small plants",
+   "Avoid too much nitrogen fertilizer",
+   "Protect helpful insects by avoiding unnecessary spraying",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Leaf Miner ng Citrus",
+  "description_fil": "Sira mula sa uod ng maliit na gamugamo na gumagawa ng lagusan sa loob ng murang dahon.",
+  "symptoms_fil": [
+   "Makintab at paliko-likong guhit sa dahon",
+   "Kulot o pilipit na murang dahon",
+   "Pagkalaglag ng dahon kapag malala"
+  ],
+  "management_fil": [
+   "Madalas na suriin ang mga bagong usbong",
+   "Alisin ang malalang apektadong murang dahon sa maliliit na tanim",
+   "Iwasan ang sobrang abonong nitrogen",
+   "Protektahan ang kapaki-pakinabang na insekto sa pag-iwas sa hindi kailangang pag-spray",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Coconut___Bud_Root_Dropping": {
+  "name": "Bud and Root Dropping",
+  "crop": "Coconut",
+  "description": "A condition involving bud or root deterioration that may cause plant decline and dropping of plant parts.",
+  "symptoms": [
+   "Declining plant vigor",
+   "Bud deterioration",
+   "Root damage",
+   "Dropping of affected plant parts"
+  ],
+  "management": [
+   "Consider inspecting the crown and roots",
+   "It is recommended to maintain proper drainage",
+   "You may remove severely damaged plant material when appropriate",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Pagkalaglag ng Usbong at Ugat",
+  "description_fil": "Kondisyon ng pagkasira ng usbong o ugat na maaaring magpahina sa tanim at maglaglag ng mga bahagi nito.",
+  "symptoms_fil": [
+   "Humihinang sigla ng tanim",
+   "Pagkasira ng usbong",
+   "Pagkasira ng ugat",
+   "Pagkalaglag ng mga apektadong bahagi"
+  ],
+  "management_fil": [
+   "Pag-isipang suriin ang tuktok at mga ugat",
+   "Mainam na panatilihin ang maayos na daluyan ng tubig",
+   "Maaari ninyong alisin ang malalang sirang bahagi kung naaangkop",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Coconut___Bud_Rot": {
+  "name": "Bud Rot",
+  "crop": "Coconut",
+  "description": "A destructive disease affecting the growing bud or crown of coconut palms.",
+  "symptoms": [
+   "Wilting spear (youngest) leaf",
+   "Foul smell from the rotting bud",
+   "Leaves near the spear turn yellow and wither"
+  ],
+  "management": [
+   "Contact PCA or your agriculture office right away",
+   "Confirmed infected palms may need to be cut and burned",
+   "Disinfect cutting tools",
+   "Keep proper spacing and a clean, airy farm",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Pagkabulok ng Usbong",
+  "description_fil": "Mapanirang sakit na umaatake sa lumalaking usbong o tuktok ng niyog.",
+  "symptoms_fil": [
+   "Nalalantang usbong na dahon",
+   "Mabahong amoy mula sa nabubulok na usbong",
+   "Naninilaw at nalalanta ang mga dahong katabi ng usbong"
+  ],
+  "management_fil": [
+   "Makipag-ugnayan agad sa PCA o tanggapan ng agrikultura",
+   "Maaaring kailangang putulin at sunugin ang kumpirmadong may sakit",
+   "I-disinfect ang mga gamit na pamutol",
+   "Panatilihin ang tamang agwat at malinis at mahanging taniman",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: Philippine Coconut Authority (PCA)",
+  "source_fil": "Batayan: Philippine Coconut Authority (PCA)"
+ },
+ "Coconut___Drying": {
+  "name": "Coconut Drying or Decline",
+  "crop": "Coconut",
+  "description": "A coconut palm condition characterized by drying foliage and possible decline caused by stress or other factors.",
+  "symptoms": [
+   "Drying fronds",
+   "Brown leaf tips",
+   "Loss of foliage",
+   "Reduced vigor"
+  ],
+  "management": [
+   "Consider checking soil moisture",
+   "It is recommended to provide adequate water during dry periods",
+   "You may inspect the roots and trunk for damage",
+   "Consider checking nutrient availability",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Pagkatuyo o Panghihina ng Niyog",
+  "description_fil": "Kondisyon ng niyog na natutuyo ang mga dahon at maaaring manghina dahil sa stress o iba pang dahilan.",
+  "symptoms_fil": [
+   "Natutuyong mga palapa",
+   "Kayumangging dulo ng dahon",
+   "Pagkaubos ng mga dahon",
+   "Humihinang sigla"
+  ],
+  "management_fil": [
+   "Pag-isipang suriin ang halumigmig ng lupa",
+   "Mainam na magbigay ng sapat na tubig kapag tag-init",
+   "Maaari ninyong suriin kung may sira ang ugat at puno",
+   "Pag-isipang suriin kung sapat ang sustansya",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Coconut___Gray_Leaf_Spot": {
+  "name": "Gray Leaf Spot",
+  "crop": "Coconut",
+  "description": "A leaf disease that causes grayish lesions and damage to coconut foliage.",
+  "symptoms": [
+   "Brown spots with ash-gray centers",
+   "Dark brown borders",
+   "Tiny black dots may appear on the upper side"
+  ],
+  "management": [
+   "Collect and prune damaged leaves",
+   "Apply recommended fertilizer, including potassium",
+   "Avoid overcrowding, especially in the nursery",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Abuhing Batik sa Dahon",
+  "description_fil": "Sakit sa dahon na nagdudulot ng abuhing sugat at pagkasira ng mga dahon ng niyog.",
+  "symptoms_fil": [
+   "Kayumangging batik na abuhin ang gitna",
+   "Maitim na kayumangging gilid",
+   "Maaaring may maliliit na itim na tuldok sa ibabaw"
+  ],
+  "management_fil": [
+   "Ipunin at pungusin ang sirang dahon",
+   "Maglagay ng inirerekomendang abono, kasama ang potassium",
+   "Iwasan ang siksikan, lalo sa punlaan",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: DA Agricultural Training Institute",
+  "source_fil": "Batayan: DA Agricultural Training Institute"
+ },
+ "Coconut___Healthy": {
+  "name": "Healthy Coconut",
+  "crop": "Coconut",
+  "description": "The coconut palm appears healthy with no obvious visible disease symptoms.",
+  "symptoms": [
+   "Green fronds",
+   "Normal crown development",
+   "No obvious rot or lesions"
+  ],
+  "management": [
+   "Consider maintaining proper watering",
+   "It is recommended to provide balanced nutrients",
+   "You may keep the palm area clean",
+   "Consider inspecting routinely"
+  ],
+  "name_fil": "Malusog na Niyog",
+  "description_fil": "Mukhang malusog ang niyog at walang kitang palatandaan ng sakit.",
+  "symptoms_fil": [
+   "Luntiang mga palapa",
+   "Normal na paglaki ng tuktok",
+   "Walang kitang bulok o sugat"
+  ],
+  "management_fil": [
+   "Pag-isipang panatilihin ang tamang pagdidilig",
+   "Mainam na magbigay ng balanseng sustansya",
+   "Maaari ninyong panatilihing malinis ang paligid ng puno",
+   "Pag-isipang regular na magsuri"
+  ]
+ },
+ "Coconut___Leaf_Rot": {
+  "name": "Leaf Rot",
+  "crop": "Coconut",
+  "description": "A condition affecting coconut leaves that leads to tissue deterioration and rotting.",
+  "symptoms": [
+   "Rotting leaf tissue",
+   "Brown or black patches",
+   "Damaged young leaves",
+   "Leaf drying"
+  ],
+  "management": [
+   "Consider removing severely damaged plant material",
+   "It is recommended to avoid excessive moisture",
+   "You may maintain proper drainage",
+   "Consider monitoring emerging leaves",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Pagkabulok ng Dahon",
+  "description_fil": "Kondisyon sa dahon ng niyog na nauuwi sa pagkasira at pagkabulok.",
+  "symptoms_fil": [
+   "Nabubulok na bahagi ng dahon",
+   "Kayumanggi o itim na mga bahagi",
+   "Sirang mga murang dahon",
+   "Pagkatuyo ng dahon"
+  ],
+  "management_fil": [
+   "Pag-isipang alisin ang malalang sirang bahagi",
+   "Mainam na iwasan ang sobrang basa",
+   "Maaari ninyong panatilihin ang maayos na daluyan ng tubig",
+   "Bantayan ang mga bagong sumisibol na dahon",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Coconut___Stem_Bleeding": {
+  "name": "Stem Bleeding",
+  "crop": "Coconut",
+  "description": "A trunk disease condition associated with reddish-brown fluid exuding from cracks or lesions.",
+  "symptoms": [
+   "Reddish-brown liquid on trunk",
+   "Dark trunk lesions",
+   "Cracking or decaying tissue",
+   "Reduced palm vigor"
+  ],
+  "management": [
+   "Consider avoiding injuries to the trunk",
+   "It is recommended to follow local guidance when inspecting and cleaning affected areas",
+   "You may work on improving the overall health of the palm",
+   "Consider consulting an agricultural technician",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Pagdurugo ng Puno",
+  "description_fil": "Kondisyon sa puno na may lumalabas na mamula-mulang kayumangging likido mula sa bitak o sugat.",
+  "symptoms_fil": [
+   "Mamula-mulang kayumangging likido sa puno",
+   "Maitim na sugat sa puno",
+   "Pagbibitak o pagkabulok",
+   "Humihinang sigla ng niyog"
+  ],
+  "management_fil": [
+   "Pag-isipang iwasang masugatan ang puno",
+   "Mainam na sundin ang lokal na payo sa pagsusuri at paglilinis ng apektadong bahagi",
+   "Maaari ninyong pagbutihin ang kabuuang kalusugan ng puno",
+   "Pag-isipang kumonsulta sa agricultural technician",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Coconut___Yellowing": {
+  "name": "Coconut Yellowing",
+  "crop": "Coconut",
+  "description": "Yellowing of coconut fronds that may be associated with nutrient deficiency, water stress, pests, or disease.",
+  "symptoms": [
+   "Yellow fronds",
+   "Loss of green color",
+   "Reduced growth",
+   "Premature frond drying"
+  ],
+  "management": [
+   "Consider checking water and drainage conditions",
+   "It is recommended to assess the soil nutrient status",
+   "You may inspect for pests",
+   "Consider seeking a diagnosis if yellowing progresses",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Paninilaw ng Niyog",
+  "description_fil": "Paninilaw ng mga palapa na maaaring dahil sa kulang na sustansya, kakulangan sa tubig, peste, o sakit.",
+  "symptoms_fil": [
+   "Madilaw na mga palapa",
+   "Pagkawala ng luntiang kulay",
+   "Mabagal na paglaki",
+   "Maagang pagkatuyo ng palapa"
+  ],
+  "management_fil": [
+   "Pag-isipang suriin ang tubig at daluyan nito",
+   "Mainam na ipasuri ang sustansya ng lupa",
+   "Maaari ninyong suriin kung may peste",
+   "Magpasuri kung lumalala ang paninilaw",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Guava___Healthy": {
+  "name": "Healthy Guava",
+  "crop": "Guava",
+  "description": "The guava plant shows no obvious signs of disease.",
+  "symptoms": [
+   "Green leaves",
+   "Normal fruit and growth",
+   "No visible spots or rot"
+  ],
+  "management": [
+   "Keep watering and fertilizing properly",
+   "Monitor leaves and fruit regularly"
+  ],
+  "name_fil": "Malusog na Bayabas",
+  "description_fil": "Walang kitang palatandaan ng sakit ang bayabas.",
+  "symptoms_fil": [
+   "Luntiang mga dahon",
+   "Normal na bunga at paglaki",
+   "Walang kitang batik o bulok"
+  ],
+  "management_fil": [
+   "Ipagpatuloy ang tamang pagdidilig at pag-aabono",
+   "Regular na bantayan ang dahon at bunga"
+  ]
+ },
+ "Guava___Phytopthora": {
+  "name": "Phytophthora Rot",
+  "crop": "Guava",
+  "description": "A rot caused by Phytophthora, a water mould that thrives in wet, poorly drained conditions.",
+  "symptoms": [
+   "Water-soaked, rotting patches on fruit",
+   "Whitish growth in very humid weather",
+   "Yellowing and weak growth if roots are affected"
+  ],
+  "management": [
+   "Improve drainage and avoid overwatering",
+   "Remove and properly dispose of infected fruit and leaves",
+   "Keep fruit and low branches off the soil",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Pagkabulok na Phytophthora",
+  "description_fil": "Pagkabulok na dulot ng Phytophthora, isang organismong parang amag na dumarami sa basa at hindi maayos na daluyan ng tubig.",
+  "symptoms_fil": [
+   "Parang basa at nabubulok na bahagi sa bunga",
+   "Maputing tubo kapag sobrang maalinsangan",
+   "Paninilaw at mahinang paglaki kung apektado ang ugat"
+  ],
+  "management_fil": [
+   "Ayusin ang daluyan ng tubig at iwasan ang sobrang dilig",
+   "Alisin at itapon nang maayos ang mga bunga at dahong may impeksyon",
+   "Ilayo sa lupa ang mga bunga at mababang sanga",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Guava___Red_Rust": {
+  "name": "Red Rust (Algal Leaf Spot)",
+  "crop": "Guava",
+  "description": "Spots caused by a parasitic green alga. Despite the name, it is not a true rust fungus.",
+  "symptoms": [
+   "Round spots with dark edges",
+   "Orange or rust-colored fuzzy tufts",
+   "Leaf drop when severe"
+  ],
+  "management": [
+   "Keep the tree vigorous with proper water and fertilizer",
+   "Prune to improve sunlight and airflow",
+   "Control weeds around the tree",
+   "Ask about a copper fungicide if it spreads",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Red Rust (Batik na Dulot ng Alga)",
+  "description_fil": "Mga batik na dulot ng parasitikong berdeng alga. Kahit tinatawag na rust, hindi ito fungus.",
+  "symptoms_fil": [
+   "Bilog na batik na may maitim na gilid",
+   "Kahel o kulay-kalawang na parang balahibo",
+   "Pagkalaglag ng dahon kapag malala"
+  ],
+  "management_fil": [
+   "Palakasin ang puno sa tamang tubig at abono",
+   "Magpungos para gumanda ang liwanag at daloy ng hangin",
+   "Kontrolin ang damo sa paligid ng puno",
+   "Magtanong tungkol sa copper fungicide kung kumakalat",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Guava___Scab": {
+  "name": "Guava Scab",
+  "crop": "Guava",
+  "description": "A fungal disease that causes rough, scabby spots, mostly on green fruit.",
+  "symptoms": [
+   "Small brown, raised-edge spots on fruit",
+   "Spots join and may crack the skin",
+   "Small, hard or misshapen fruit"
+  ],
+  "management": [
+   "Remove and properly dispose of infected fruit and leaves",
+   "Prune to improve sunlight and airflow",
+   "Limit insect wounds on the fruit",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Scab ng Bayabas",
+  "description_fil": "Sakit na dulot ng fungus na nagdudulot ng magaspang at parang langib na batik, madalas sa hilaw na bunga.",
+  "symptoms_fil": [
+   "Maliliit na kayumangging batik na nakaangat ang gilid sa bunga",
+   "Nagdidikit ang batik at maaaring pumutok ang balat",
+   "Maliit, matigas o pangit ang hugis na bunga"
+  ],
+  "management_fil": [
+   "Alisin at itapon nang maayos ang mga bunga at dahong may impeksyon",
+   "Magpungos para gumanda ang liwanag at daloy ng hangin",
+   "Bawasan ang sugat ng insekto sa bunga",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Guava___Styler_And_Root": {
+  "name": "Stylar End and Root Rot",
+  "crop": "Guava",
+  "description": "This class covers rot starting at the flower end of the fruit, and root rot. Have it checked to know which one it is.",
+  "symptoms": [
+   "Dark, soft patch at the flower end of the fruit",
+   "Rot spreads as the fruit ripens",
+   "Yellowing and stunted growth if roots are rotting"
+  ],
+  "management": [
+   "Remove and properly dispose of infected fruit and leaves",
+   "Prune to improve sunlight and airflow",
+   "Plant in well-drained soil and avoid overwatering",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Pagkabulok ng Dulo ng Bunga at Ugat",
+  "description_fil": "Saklaw ng klaseng ito ang pagkabulok mula sa dulo ng bunga (kung saan galing ang bulaklak) at pagkabulok ng ugat. Ipasuri para malaman kung alin.",
+  "symptoms_fil": [
+   "Maitim at malambot na bahagi sa dulo ng bunga",
+   "Kumakalat ang bulok habang nahihinog",
+   "Paninilaw at pagkapandak kung nabubulok ang ugat"
+  ],
+  "management_fil": [
+   "Alisin at itapon nang maayos ang mga bunga at dahong may impeksyon",
+   "Magpungos para gumanda ang liwanag at daloy ng hangin",
+   "Magtanim sa lupang maayos ang daluyan at iwasan ang sobrang dilig",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Other___Not_a_crop": {
+  "name": "Not a Crop",
+  "crop": "Unknown",
+  "description": "The image is classified as not belonging to any of the supported crop categories.",
+  "symptoms": [
+   "Image may not contain a supported crop",
+   "Unrecognized plant or object",
+   "Image may be unclear or out of focus"
+  ],
+  "management": [
+   "Consider capturing a clear image of the crop leaf or plant",
+   "It is recommended to ensure proper lighting",
+   "You may center the plant in the image",
+   "Consider trying again with Banana, Calamansi, Coconut, Guava, or Rice"
+  ],
+  "name_fil": "Hindi Pananim",
+  "description_fil": "Hindi kabilang ang larawan sa mga sinusuportahang pananim.",
+  "symptoms_fil": [
+   "Maaaring walang sinusuportahang pananim sa larawan",
+   "Hindi kilalang halaman o bagay",
+   "Maaaring malabo o wala sa pokus ang larawan"
+  ],
+  "management_fil": [
+   "Kumuha ng malinaw na larawan ng dahon o halaman",
+   "Tiyaking sapat ang liwanag",
+   "Ilagay sa gitna ang halaman",
+   "Subukan muli gamit ang saging, calamansi, niyog, bayabas, o palay"
+  ]
+ },
+ "Rice___Bacterial_Leaf_Blight": {
+  "name": "Bacterial Leaf Blight",
+  "crop": "Rice",
+  "description": "A bacterial disease that damages rice leaves and can cause substantial yield losses.",
+  "symptoms": [
+   "Seedlings may wilt and die",
+   "Water-soaked stripes along leaf edges that turn yellow",
+   "Damage spreads across the leaf"
+  ],
+  "management": [
+   "Plant resistant varieties",
+   "Use certified, healthy seed",
+   "Avoid flooding; keep water about 2 to 3 cm deep",
+   "Weed regularly and avoid injuring plants",
+   "Destroy or plow under infected crop residue",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Bacterial Leaf Blight",
+  "description_fil": "Sakit na dulot ng bakterya na sumisira sa dahon ng palay at maaaring magpababa nang malaki sa ani.",
+  "symptoms_fil": [
+   "Maaaring malanta at mamatay ang punla",
+   "Parang basang guhit sa gilid ng dahon na naninilaw",
+   "Kumakalat ang sira sa buong dahon"
+  ],
+  "management_fil": [
+   "Magtanim ng matibay na barayti",
+   "Gumamit ng sertipikado at malusog na binhi",
+   "Iwasang lumubog; panatilihing 2 hanggang 3 cm ang tubig",
+   "Regular na magdamo at iwasang masugatan ang tanim",
+   "Sirain o isama sa pag-araro ang tirang tanim na may sakit",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Bacterial_Leaf_Streak": {
+  "name": "Bacterial Leaf Streak",
+  "crop": "Rice",
+  "description": "A bacterial disease causing narrow streak-like lesions on rice leaves.",
+  "symptoms": [
+   "See-through streaks between leaf veins",
+   "Tiny droplets on the streaks",
+   "Streaks merge into large brown areas"
+  ],
+  "management": [
+   "Use certified, healthy seed",
+   "Avoid too much nitrogen fertilizer",
+   "Destroy or plow under infected crop residue",
+   "Plant resistant varieties",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Bacterial Leaf Streak",
+  "description_fil": "Sakit na dulot ng bakterya na nagdudulot ng makikitid na guhit sa dahon ng palay.",
+  "symptoms_fil": [
+   "Naaaninag na guhit sa pagitan ng mga ugat ng dahon",
+   "Maliliit na patak sa mga guhit",
+   "Nagdidikit ang guhit at nagiging malaking kayumangging bahagi"
+  ],
+  "management_fil": [
+   "Gumamit ng sertipikado at malusog na binhi",
+   "Iwasan ang sobrang abonong nitrogen",
+   "Sirain o isama sa pag-araro ang tirang tanim na may sakit",
+   "Magtanim ng matibay na barayti",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Bakanae": {
+  "name": "Bakanae Disease",
+  "crop": "Rice",
+  "description": "A fungal disease that can cause abnormal elongation and weak growth of rice seedlings.",
+  "symptoms": [
+   "Pale, thin, unusually tall seedlings",
+   "Some plants die later",
+   "White powdery fungus may appear"
+  ],
+  "management": [
+   "Do not use seed from an infected field",
+   "Use certified, healthy seed",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Sakit na Bakanae",
+  "description_fil": "Sakit na dulot ng fungus na nagpapahaba nang hindi normal at nagpapahina sa punla ng palay.",
+  "symptoms_fil": [
+   "Maputla, payat at sobrang taas na punla",
+   "May mga tanim na namamatay kalaunan",
+   "Maaaring may lumabas na puting pulbos na fungus"
+  ],
+  "management_fil": [
+   "Huwag gumamit ng binhi mula sa bukid na may sakit",
+   "Gumamit ng sertipikado at malusog na binhi",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Blast": {
+  "name": "Rice Blast",
+  "crop": "Rice",
+  "description": "A fungal disease that can affect rice leaves, nodes, and panicles.",
+  "symptoms": [
+   "Spindle-shaped leaf spots with gray centers and brown edges",
+   "Blackened, rotting nodes; stems may break",
+   "Empty or partly filled grains"
+  ],
+  "management": [
+   "Plant resistant varieties",
+   "Avoid planting too densely",
+   "Apply the right amount of fertilizer and manage water",
+   "Destroy or plow under infected crop residue",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Rice Blast",
+  "description_fil": "Sakit na dulot ng fungus na maaaring umatake sa dahon, buko at uhay ng palay.",
+  "symptoms_fil": [
+   "Hugis-ikiran na batik na abuhin ang gitna at kayumanggi ang gilid",
+   "Nangingitim at nabubulok na buko; maaaring mabali ang tangkay",
+   "Ipa o kulang sa laman na butil"
+  ],
+  "management_fil": [
+   "Magtanim ng matibay na barayti",
+   "Iwasan ang masyadong siksik na pagtatanim",
+   "Mag-abono nang tama at pangasiwaan ang tubig",
+   "Sirain o isama sa pag-araro ang tirang tanim na may sakit",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Brown_Spot": {
+  "name": "Brown Spot",
+  "crop": "Rice",
+  "description": "A fungal disease that causes brown spots on rice leaves and may affect grains.",
+  "symptoms": [
+   "Dark brown spots on leaves",
+   "Spots on the grains or seeds"
+  ],
+  "management": [
+   "Do not use seed from an infected field",
+   "Apply balanced nitrogen, phosphorus and potassium",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Kayumangging Batik",
+  "description_fil": "Sakit na dulot ng fungus na nagdudulot ng kayumangging batik sa dahon at maaaring makaapekto sa butil.",
+  "symptoms_fil": [
+   "Maitim na kayumangging batik sa dahon",
+   "Batik sa butil o binhi"
+  ],
+  "management_fil": [
+   "Huwag gumamit ng binhi mula sa bukid na may sakit",
+   "Maglagay ng balanseng nitrogen, phosphorus at potassium",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___False_Smut": {
+  "name": "False Smut",
+  "crop": "Rice",
+  "description": "A fungal disease that replaces individual rice grains with greenish or yellowish smut balls.",
+  "symptoms": [
+   "Velvety green or yellow balls on panicles",
+   "Affected grains enlarged",
+   "Smut balls later darken"
+  ],
+  "management": [
+   "Consider using clean seeds",
+   "It is recommended to avoid excessive nitrogen",
+   "You may remove infected panicles where practical",
+   "Consider following local crop protection recommendations",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "False Smut",
+  "description_fil": "Sakit na dulot ng fungus na pinapalitan ang mga butil ng palay ng maberde o madilaw na bolang amag.",
+  "symptoms_fil": [
+   "Malapelus na berde o dilaw na bola sa uhay",
+   "Lumaking apektadong butil",
+   "Umiitim ang mga bola kalaunan"
+  ],
+  "management_fil": [
+   "Pag-isipang gumamit ng malinis na binhi",
+   "Mainam na iwasan ang sobrang nitrogen",
+   "Maaari ninyong alisin ang mga uhay na may impeksyon kung kaya",
+   "Sundin ang lokal na rekomendasyon sa pag-iingat ng pananim",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Rice___Grassy_Stunt_Virus": {
+  "name": "Grassy Stunt Virus",
+  "crop": "Rice",
+  "description": "A viral disease that causes abnormal rice growth and is associated with planthopper transmission.",
+  "symptoms": [
+   "Severely stunted with many upright tillers",
+   "Short, stiff, narrow pale leaves",
+   "Small brown spots or stripes"
+  ],
+  "management": [
+   "Plant resistant varieties",
+   "Dry the field to destroy weeds and stubble",
+   "Avoid unnecessary insecticide spraying",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Grassy Stunt Virus",
+  "description_fil": "Sakit na dulot ng virus na nagpapabago sa paglaki ng palay at naikakalat ng planthopper.",
+  "symptoms_fil": [
+   "Sobrang pandak at maraming tuwid na suwi",
+   "Maikli, matigas, makitid at maputlang dahon",
+   "Maliliit na kayumangging batik o guhit"
+  ],
+  "management_fil": [
+   "Magtanim ng matibay na barayti",
+   "Patuyuin ang bukid para masira ang damo at pinaggapasan",
+   "Iwasan ang hindi kailangang pag-spray ng pamatay-insekto",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Healthy": {
+  "name": "Healthy Rice",
+  "crop": "Rice",
+  "description": "The rice plant appears healthy with no obvious disease symptoms.",
+  "symptoms": [
+   "Green leaves",
+   "Normal tillering",
+   "Healthy plant development"
+  ],
+  "management": [
+   "Consider maintaining proper water management",
+   "It is recommended to apply balanced fertilizer",
+   "You may continue to monitor for pests and diseases"
+  ],
+  "name_fil": "Malusog na Palay",
+  "description_fil": "Mukhang malusog ang palay at walang kitang palatandaan ng sakit.",
+  "symptoms_fil": [
+   "Luntiang mga dahon",
+   "Normal na pagsusuwi",
+   "Malusog na paglaki ng tanim"
+  ],
+  "management_fil": [
+   "Pag-isipang panatilihin ang tamang pamamahala ng tubig",
+   "Mainam na maglagay ng balanseng abono",
+   "Patuloy na bantayan kung may peste at sakit"
+  ]
+ },
+ "Rice___Leaf_Scald": {
+  "name": "Leaf Scald",
+  "crop": "Rice",
+  "description": "A fungal disease that causes scald-like lesions on rice leaves.",
+  "symptoms": [
+   "Large irregular lesions",
+   "Scalded-looking leaf areas",
+   "Gray or pale centers",
+   "Leaf drying"
+  ],
+  "management": [
+   "Consider maintaining field sanitation",
+   "It is recommended to use recommended varieties",
+   "You may avoid excessive nitrogen",
+   "Consider monitoring the crop regularly",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Leaf Scald",
+  "description_fil": "Sakit na dulot ng fungus na nagdudulot ng parang nabanlian na sugat sa dahon ng palay.",
+  "symptoms_fil": [
+   "Malalaki at hindi pantay na sugat",
+   "Mga bahaging parang nabanlian",
+   "Abuhin o maputlang gitna",
+   "Pagkatuyo ng dahon"
+  ],
+  "management_fil": [
+   "Pag-isipang panatilihing malinis ang bukid",
+   "Mainam na gamitin ang mga inirerekomendang barayti",
+   "Maaari ninyong iwasan ang sobrang nitrogen",
+   "Regular na bantayan ang pananim",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "General information. Not yet checked against a Department of Agriculture source.",
+  "source_fil": "Pangkalahatang impormasyon. Hindi pa nasusuri batay sa sanggunian ng Department of Agriculture."
+ },
+ "Rice___Ragged_Stunt_Virus": {
+  "name": "Ragged Stunt Virus",
+  "crop": "Rice",
+  "description": "A viral disease transmitted by planthoppers that affects rice growth and leaf development.",
+  "symptoms": [
+   "Stunted plants",
+   "Ragged or serrated leaf edges",
+   "Twisted leaf tips"
+  ],
+  "management": [
+   "Plant resistant varieties",
+   "Dry the field to destroy weeds and stubble",
+   "Avoid unnecessary insecticide spraying",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Ragged Stunt Virus",
+  "description_fil": "Sakit na dulot ng virus na naikakalat ng planthopper at nakaaapekto sa paglaki ng palay at dahon.",
+  "symptoms_fil": [
+   "Pandak na tanim",
+   "Punit-punit o may ngiping gilid ng dahon",
+   "Pilipit na dulo ng dahon"
+  ],
+  "management_fil": [
+   "Magtanim ng matibay na barayti",
+   "Patuyuin ang bukid para masira ang damo at pinaggapasan",
+   "Iwasan ang hindi kailangang pag-spray ng pamatay-insekto",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Sheath_Blight": {
+  "name": "Sheath Blight",
+  "crop": "Rice",
+  "description": "A fungal disease that affects rice leaf sheaths and can spread to leaves.",
+  "symptoms": [
+   "Greenish-gray oval spots near the water line",
+   "Spots turn grayish-white with brown edges",
+   "Spreads up the sheaths and leaves"
+  ],
+  "management": [
+   "Use proper seeding rate and wider spacing",
+   "Check nitrogen needs with the Leaf Color Chart",
+   "Drain the field for a few days at maximum tillering",
+   "Plow deeply after harvest to bury stubble and weeds",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Sheath Blight",
+  "description_fil": "Sakit na dulot ng fungus na umaatake sa kaluban ng palay at maaaring umakyat sa mga dahon.",
+  "symptoms_fil": [
+   "Biluhabang maberde-abuhing batik malapit sa lebel ng tubig",
+   "Pumuputi-abo ang batik na may kayumangging gilid",
+   "Umaakyat sa kaluban at dahon"
+  ],
+  "management_fil": [
+   "Tamang dami ng binhi at mas maluwang na agwat",
+   "Alamin ang kailangang nitrogen gamit ang Leaf Color Chart",
+   "Patuyuin ang bukid nang ilang araw sa pinakamaraming pagsusuwi",
+   "Mag-araro nang malalim pagkaani para mabaon ang dayami at damo",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Sheath_Rot": {
+  "name": "Sheath Rot",
+  "crop": "Rice",
+  "description": "A disease affecting rice sheaths and upper plant tissues, potentially reducing grain development.",
+  "symptoms": [
+   "Irregular spots with gray centers and brown edges on the upper sheath",
+   "Panicle stays inside or only partly comes out",
+   "Unfilled, discolored grains"
+  ],
+  "management": [
+   "Use certified, healthy seed",
+   "Avoid planting too densely",
+   "Avoid too much nitrogen fertilizer",
+   "Plow under diseased plants and weeds",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Sheath Rot",
+  "description_fil": "Sakit na umaatake sa kaluban at itaas na bahagi ng palay at maaaring magpahina sa pagbuo ng butil.",
+  "symptoms_fil": [
+   "Hindi pantay na batik, abuhin ang gitna at kayumanggi ang gilid, sa itaas na kaluban",
+   "Hindi lumalabas o bahagya lang lumalabas ang uhay",
+   "Ipa at nag-iba ang kulay na butil"
+  ],
+  "management_fil": [
+   "Gumamit ng sertipikado at malusog na binhi",
+   "Iwasan ang masyadong siksik na pagtatanim",
+   "Iwasan ang sobrang abonong nitrogen",
+   "Isama sa pag-araro ang may sakit na tanim at damo",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Stem_Rot": {
+  "name": "Stem Rot",
+  "crop": "Rice",
+  "description": "A disease affecting rice stems and basal tissues that may weaken plants and reduce grain filling.",
+  "symptoms": [
+   "Black spots on leaf sheaths",
+   "Rotting stem at the water line",
+   "Plants fall over"
+  ],
+  "management": [
+   "Check soil nutrients; avoid excess nitrogen and lack of potassium",
+   "Choose short-maturing varieties",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Stem Rot",
+  "description_fil": "Sakit na umaatake sa tangkay at puno ng palay na maaaring magpahina sa tanim at magpababa sa pagpuno ng butil.",
+  "symptoms_fil": [
+   "Itim na batik sa kaluban",
+   "Nabubulok na tangkay sa lebel ng tubig",
+   "Natutumba ang tanim"
+  ],
+  "management_fil": [
+   "Alamin ang sustansya ng lupa; iwasan ang sobrang nitrogen at kulang na potassium",
+   "Pumili ng maagang mahinog na barayti",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ },
+ "Rice___Tungro_Virus": {
+  "name": "Rice Tungro",
+  "crop": "Rice",
+  "description": "A viral disease complex transmitted by leafhoppers that affects rice growth and coloration.",
+  "symptoms": [
+   "Young leaves look mottled",
+   "Older leaves turn yellow to orange",
+   "Stunted plants with slightly fewer tillers"
+  ],
+  "management": [
+   "Plant resistant varieties",
+   "Plant at the same time as neighboring farms",
+   "Leave the field fallow for one month in affected areas",
+   "Plow under severely affected fields",
+   "Confirm with your agriculture office before treating."
+  ],
+  "name_fil": "Tungro ng Palay",
+  "description_fil": "Sakit na dulot ng virus na naikakalat ng leafhopper at nakaaapekto sa paglaki at kulay ng palay.",
+  "symptoms_fil": [
+   "Batik-batik ang mga murang dahon",
+   "Nagiging dilaw hanggang kahel ang matatandang dahon",
+   "Pandak na tanim at bahagyang kaunti ang suwi"
+  ],
+  "management_fil": [
+   "Magtanim ng matibay na barayti",
+   "Makisabay sa pagtatanim ng mga karatig na bukid",
+   "Ipahinga ang bukid nang isang buwan sa apektadong lugar",
+   "Araruhin ang bukid na malala ang sakit",
+   "Kumpirmahin muna sa tanggapan ng agrikultura bago maggamot."
+  ],
+  "source": "Based on: PhilRice",
+  "source_fil": "Batayan: PhilRice"
+ }
+}
