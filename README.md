@@ -318,6 +318,18 @@ Download: https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detect
 
 ## 📸 XI. Sample Screenshots
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/38c4bfc6-b7de-4dc3-9f47-b4f0602b9d41" width="18%" />
+  <img src="https://github.com/user-attachments/assets/f12e4aae-3db0-44c7-a31e-f7b66fd9c4e3" width="18%" />
+  <img src="https://github.com/user-attachments/assets/703b374b-6e75-4f9e-abef-5e0d62c7432f" width="18%" />
+  <img src="https://github.com/user-attachments/assets/03cb98bf-b9e5-492a-abf4-ced54e99de86" width="18%" />
+  <img src="https://github.com/user-attachments/assets/e1cce564-14a4-4f3c-bc99-ed4bab569057" width="18%" />
+</div>
+
+
+
+
+
 
 ---
 
