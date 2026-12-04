@@ -119,7 +119,6 @@ flowchart LR
     E --> H[🟡 Not sure]
     E --> I[⚪ Not a recognized crop]
     F --> J[(History)]
-    G --> J
 ```
 
 ---
