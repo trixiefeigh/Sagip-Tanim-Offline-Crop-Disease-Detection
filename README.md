@@ -4,7 +4,7 @@
  
 🌾 **Rice** &nbsp;&nbsp; 🥥 **Coconut** &nbsp;&nbsp; 🍈 **Guava** &nbsp;&nbsp; 🍋 **Kalamansi** &nbsp;&nbsp; 🍌 **Banana**
  
-[Overview](#overview) &nbsp;&bull;&nbsp; [Features](#vi-main-features) &nbsp;&bull;&nbsp; [OOP Concepts](#ix-oop-concepts-demonstrated) &nbsp;&bull;&nbsp; [How to Run](#x-instructions-for-running-the-program) &nbsp;&bull;&nbsp; [Team](#viii-team-members-and-roles)
+<!--[Overview](#overview) &nbsp;&bull;&nbsp; [Features](#vi-main-features) &nbsp;&bull;&nbsp; [OOP Concepts](#ix-oop-concepts-demonstrated) &nbsp;&bull;&nbsp; [How to Run](#x-instructions-for-running-the-program) &nbsp;&bull;&nbsp; [Team](#viii-team-members-and-roles) -->
  
 </div>
  
