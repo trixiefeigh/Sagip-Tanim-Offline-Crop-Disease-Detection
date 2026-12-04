@@ -12,10 +12,8 @@ public abstract class BaseClassifier implements DiseaseClassifier {
         this.labels = labels;
     }
 
-    /** Bawat subclass ay nagbabalik ng isang score bawat label. */
     protected abstract float[] predict(Bitmap image);
 
-    /** Default: pinakamataas na score ang una. Puwedeng palitan ng subclass. */
     protected List<Diagnosis> rank(float[] scores, int topK) {
         List<Diagnosis> results = new ArrayList<>();
         for (int i = 0; i < labels.size(); i++) {
@@ -40,13 +38,7 @@ public abstract class BaseClassifier implements DiseaseClassifier {
         return rank(scores, topK);
     }
 
-    /**
-     * Pumili na ang gumagamit ng pananim, kaya ang sakit lang sa loob nito ang titingnan.
-     * - confidence ng sakit = bahagi ng score sa loob ng pananim (nagsusuma sa 100%).
-     * - cropConfidence = kabuuang score ng piniling pananim, ibig sabihin gaano kasigurado
-     *   ang model na iyon nga ang nasa larawan.
-     * Walang laman ang ibinabalik kung walang label ang pananim na iyon.
-     */
+   
     protected List<Diagnosis> rankWithinCrop(float[] p, int topK, String crop) {
         List<Integer> idx = new ArrayList<>();
         float mass = 0f;
