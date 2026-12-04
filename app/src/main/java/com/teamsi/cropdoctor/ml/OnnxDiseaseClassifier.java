@@ -22,7 +22,6 @@ import org.json.JSONArray;
 import org.json.JSONException;
 
 public class OnnxDiseaseClassifier extends BaseClassifier {
-    // Dagdagan ang numerong ito kapag pinalitan ang model.onnx sa assets
     private static final int MODEL_VERSION = 2;
     private static final String MODEL_ASSET = "model.onnx";
     private static final String LABELS_ASSET = "classes.json";
@@ -53,7 +52,6 @@ public class OnnxDiseaseClassifier extends BaseClassifier {
         }
     }
 
-    /** Crop muna: pinagsasama ang probabilities ng bawat crop, saka pipiliin ang disease sa loob nito. */
     @Override
     protected List<Diagnosis> rank(float[] p, int topK) {
         Map<String, Float> totals = new HashMap<>();
@@ -142,7 +140,6 @@ public class OnnxDiseaseClassifier extends BaseClassifier {
         return out;
     }
 
-    /** Maliit na helper para sa pagbasa ng classes.json. */
     private static final class ByteArrayBuffer {
         private final java.io.ByteArrayOutputStream bos = new java.io.ByteArrayOutputStream();
         void write(byte[] b, int len) { bos.write(b, 0, len); }
