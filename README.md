@@ -86,8 +86,8 @@ Farmers often notice crop disease late and cannot easily tell which disease it i
 
 ## 👩‍🌾 V. Target Users
 
-- **Primary:** small-scale farmers and agricultural workers in the Philippines with an Android phone (Android 7.0 or newer)
-- **Secondary:** agricultural extension workers, gardeners, and plant enthusiasts.
+- **Primary:** Small-scale farmers and agricultural workers in the Philippines with an Android phone (Android 7.0 or newer)
+- **Secondary:** Agricultural extension workers, gardeners, and plant enthusiasts.
 
 ---
 
@@ -343,11 +343,7 @@ ScanResult (abstract)
 
 ---
 
-## 🤝 XIV. Project Contributors
-
-- 
-
-# Acknowledgments
+## 🤝 XIV. Acknowledgments
 
 ## Training Model
 This project utilizes the open-source PyTorch Image Models
