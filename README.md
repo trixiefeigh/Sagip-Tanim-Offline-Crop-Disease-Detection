@@ -307,7 +307,7 @@ ScanResult (abstract)
 
 ### UML Class Diagram
 
-![UML class diagram](docs/uml-class-diagram.png)
+![UML class diagram](01_uml_class_diagram.png)
 
 
 ---
