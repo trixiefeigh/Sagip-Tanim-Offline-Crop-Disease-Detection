@@ -314,45 +314,9 @@ ScanResult (abstract)
 
 ---
 
-## 🚀 X. Instructions for Running the Program
+## 🚀 X. Application
 
-**Requirements:** Android Studio (latest stable), Git, and an Android 7.0+ phone or emulator.
 
-**Step 1. Clone the repository** (replace the link and folder name)
-
-```bash
-git clone [FILL IN: repository URL]
-cd Sagip-Tanim
-```
-
-**Step 2. Open the folder** in Android Studio.
-
-**Step 3. Check the model files** in `app/src/main/assets/`: `model.onnx`, `classes.json`, `diseases.json`.
-Where to get `model.onnx`: [FILL IN]
-
-**Step 4. Let Gradle sync.** Internet is needed the first time.
-
-**Step 5. Run the app.** Press **Run**, or use the terminal with a phone connected.
-
-Windows:
-
-```bash
-.\gradlew.bat installDebug
-```
-
-macOS or Linux:
-
-```bash
-./gradlew installDebug
-```
-
-**Run the unit tests** (on Windows, use `.\gradlew.bat test`)
-
-```bash
-./gradlew test
-```
-
----
 
 ## 📸 XI. Sample Screenshots
 
