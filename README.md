@@ -332,6 +332,7 @@ ScanResult (abstract)
 - The confidence thresholds have not been tuned on a large set of photos.
 - Disease recommendations still need to be verified by an agriculturist. Status: 
 - Tested on an OPPO A5i (Android 14).
+- Limited datasets
   
 ---
 
