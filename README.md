@@ -343,7 +343,7 @@ Download: https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detect
 
 ---
 
-## 🤝 XIV. Acknowledgments
+## 🤝 XIV. Acknowledgements
 
 ## Training Model
 This project utilizes the open-source PyTorch Image Models
