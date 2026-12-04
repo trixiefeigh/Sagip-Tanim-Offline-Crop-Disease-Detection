@@ -384,7 +384,7 @@ macOS or Linux:
 
 - 
 
-### Acknowledgments
+# Acknowledgments
 
 ## Training Model
 This project utilizes the open-source PyTorch Image Models
@@ -402,7 +402,7 @@ Original Repository: https://github.com/huggingface/pytorch-image-models
 
 License: Apache License 2.0
 
-# Modifications
+### Modifications
 
 The original library is used as a foundation for this project. The model
 configuration, training, fine-tuning, and crop disease classification
