@@ -4,19 +4,20 @@
  
 🌾 **Rice** &nbsp;&nbsp; 🥥 **Coconut** &nbsp;&nbsp; 🍈 **Guava** &nbsp;&nbsp; 🍋 **Kalamansi** &nbsp;&nbsp; 🍌 **Banana**
  
- [Overview](#overview) &nbsp;&bull;&nbsp; [Features](#vi-main-features) &nbsp;&bull;&nbsp; [OOP Concepts](#ix-oop-concepts-demonstrated) &nbsp;&bull;&nbsp; [How to Run](#x-instructions-for-running-the-program) &nbsp;&bull;&nbsp; [Team](#viii-team-members-and-roles) 
+ [Overview](#-overview) &nbsp;&bull;&nbsp; [Features](#-vi-main-features) &nbsp;&bull;&nbsp; [OOP Concepts](#-ix-oop-concepts-demonstrated) &nbsp;&bull;&nbsp; [How to Run](#-x-application) &nbsp;&bull;&nbsp; [Team](#-viii-team-members-and-roles)
  
 </div>
  
 ---
- 
+
+<a id="overview"></a>
 ## 🌿 Overview
  
 **Sagip Tanim** is an Android application that identifies probable crop diseases from leaf photographs through on-device image analysis. It reports a confidence level and recommends appropriate actions without requiring an internet connection. It supports rice, coconut, guava, kalamansi, and banana, and was developed for OOP 101, 1st Semester AY 2026-2027.
  
 <!-- To add a picture here: click this line in the GitHub editor, then drag and drop your Home screenshot -->
  
-**Team:** 
+**Team 13** 
  
 > Sagip Tanim provides preliminary guidance and does not replace a professional diagnosis. For serious outbreaks, consult the local agriculture office.
  
@@ -91,6 +92,7 @@ Farmers often struggle to identify crop diseases due to limited access to expert
 
 ---
 
+<a id="overview"></a>
 ## ✨ VI. Main Features
 
 | Feature | Description |
@@ -149,7 +151,7 @@ The checks are applied in this order. A photo counts as not a crop when the mode
 The confidence is the best match among the chosen crop's labels. It is not a measure of the model's accuracy.
 
 ---
-
+<a id="overview"></a>
 ## 👥 VIII. Team Members and Roles
 
 | Name | Role | Main responsibilities |
@@ -161,7 +163,7 @@ The confidence is the best match among the chosen crop's labels. It is not a mea
 Roles are not exclusive. Every member also contributes technical work.
 
 ---
-
+<a id="overview"></a>
 ## 🧩 IX. OOP Concepts Demonstrated
 
 | Principle | Where it is used |
