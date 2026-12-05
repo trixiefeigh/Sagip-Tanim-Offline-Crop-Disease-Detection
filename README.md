@@ -166,93 +166,9 @@ Roles are not exclusive. Every member also contributes technical work.
 
  
 All four pillars are applied in the Java code under `com.teamsi.cropdoctor`.
- 
-### 1. Encapsulation
- 
-> Keep the data and the rules that protect it inside one class.
- 
-- **Validated values.** `Diagnosis` keeps its fields `private final` and limits every confidence value to the range 0 to 1.
- 
-```java
-private final float confidence;
-private final float cropConfidence;
-...
-this.confidence = Math.max(0f, Math.min(1f, confidence));
-this.cropConfidence = Math.max(0f, Math.min(1f, cropConfidence));
-...
-public float getConfidence() { return confidence; }
-```
- 
-- **Protected list of crops.** `CropRegistry` hides its list and prevents other classes from changing it.
- 
-```java
-private static final List<Crop> CROPS = Collections.unmodifiableList(
-        Arrays.asList(new Banana(), new Coconut(), new Guava(), new Rice(), new Calamansi()));
-```
- 
-- **Hidden storage details.** `HistoryRepository` keeps its files and limits private. Other classes use `all()`, `add()`, and `clear()`.
-- **Read-only records.** `ScanRecord` and `DiseaseInfo` expose their data through getters only.
- 
-### 2. Inheritance
- 
-> Share what is common in a parent and specialize in the child.
- 
-- **Crops.** Each crop extends the abstract class `Crop` and reuses `getName()`.
- 
-```java
-public class Rice extends Crop {
-    public Rice() { super("Rice"); }
- 
-    @Override
-    public int getDisplayNameRes() { return R.string.crop_rice; }
- 
-    @Override
-    public int getPhotoTipRes() { return R.string.tip_rice; }
-}
-```
- 
-- **Classifiers.** `OnnxDiseaseClassifier` and `MockClassifier` extend `BaseClassifier` and reuse its `classify()` and `rankWithinCrop()` methods.
- 
-```
-Crop (abstract)
-├── Banana
-├── Coconut
-├── Guava
-├── Rice
-└── Calamansi
- 
-BaseClassifier (abstract, implements DiseaseClassifier)
-├── OnnxDiseaseClassifier   (used by the application)
-└── MockClassifier          (random results for testing)
-```
- 
-### 3. Polymorphism
- 
-> One call, many behaviors.
- 
-- **Each crop gives its own photo tip.** The Crop Guide makes the same call for any crop.
- 
-```java
-((TextView) tip.findViewById(R.id.infoBody)).setText(getString(crop.getPhotoTipRes()));
-```
- 
-- **Overriding.** `BaseClassifier` provides a default `rank()`. `OnnxDiseaseClassifier` overrides it to select the crop first and then the diseases within that crop.
- 
-```java
-@Override
-protected List<Diagnosis> rank(float[] p, int topK) {
-```
- 
-- **Interchangeable classifiers.** The result screen uses the interface type, so the classifier can be replaced without changing the screen.
- 
-```java
-DiseaseClassifier classifier = ClassifierProvider.get(this);
-List<Diagnosis> top = classifier.classify(bmp, 3, cropFilter);
-```
- 
-- **Overloading.** `classify(image, topK)` and `classify(image, topK, cropFilter)` share a name but accept different parameters.
- 
-### 4. Abstraction
+
+
+### 1. Abstraction
  
 > Show what something does and hide how it does it.
  
@@ -296,8 +212,92 @@ ScanResult (abstract)
 ├── UnsureResult
 └── NotCropResult
 ```
-
-
+ 
+### 2. Encapsulation
+ 
+> Keep the data and the rules that protect it inside one class.
+ 
+- **Validated values.** `Diagnosis` keeps its fields `private final` and limits every confidence value to the range 0 to 1.
+ 
+```java
+private final float confidence;
+private final float cropConfidence;
+...
+this.confidence = Math.max(0f, Math.min(1f, confidence));
+this.cropConfidence = Math.max(0f, Math.min(1f, cropConfidence));
+...
+public float getConfidence() { return confidence; }
+```
+ 
+- **Protected list of crops.** `CropRegistry` hides its list and prevents other classes from changing it.
+ 
+```java
+private static final List<Crop> CROPS = Collections.unmodifiableList(
+        Arrays.asList(new Banana(), new Coconut(), new Guava(), new Rice(), new Calamansi()));
+```
+ 
+- **Hidden storage details.** `HistoryRepository` keeps its files and limits private. Other classes use `all()`, `add()`, and `clear()`.
+- **Read-only records.** `ScanRecord` and `DiseaseInfo` expose their data through getters only.
+ 
+### 3. Inheritance
+ 
+> Share what is common in a parent and specialize in the child.
+ 
+- **Crops.** Each crop extends the abstract class `Crop` and reuses `getName()`.
+ 
+```java
+public class Rice extends Crop {
+    public Rice() { super("Rice"); }
+ 
+    @Override
+    public int getDisplayNameRes() { return R.string.crop_rice; }
+ 
+    @Override
+    public int getPhotoTipRes() { return R.string.tip_rice; }
+}
+```
+ 
+- **Classifiers.** `OnnxDiseaseClassifier` and `MockClassifier` extend `BaseClassifier` and reuse its `classify()` and `rankWithinCrop()` methods.
+ 
+```
+Crop (abstract)
+├── Banana
+├── Coconut
+├── Guava
+├── Rice
+└── Calamansi
+ 
+BaseClassifier (abstract, implements DiseaseClassifier)
+├── OnnxDiseaseClassifier   (used by the application)
+└── MockClassifier          (random results for testing)
+```
+ 
+### 4. Polymorphism
+ 
+> One call, many behaviors.
+ 
+- **Each crop gives its own photo tip.** The Crop Guide makes the same call for any crop.
+ 
+```java
+((TextView) tip.findViewById(R.id.infoBody)).setText(getString(crop.getPhotoTipRes()));
+```
+ 
+- **Overriding.** `BaseClassifier` provides a default `rank()`. `OnnxDiseaseClassifier` overrides it to select the crop first and then the diseases within that crop.
+ 
+```java
+@Override
+protected List<Diagnosis> rank(float[] p, int topK) {
+```
+ 
+- **Interchangeable classifiers.** The result screen uses the interface type, so the classifier can be replaced without changing the screen.
+ 
+```java
+DiseaseClassifier classifier = ClassifierProvider.get(this);
+List<Diagnosis> top = classifier.classify(bmp, 3, cropFilter);
+```
+ 
+- **Overloading.** `classify(image, topK)` and `classify(image, topK, cropFilter)` share a name but accept different parameters.
+ 
 ### UML Class Diagram
 
 ![UML class diagram](01_uml_class_diagram.png)
