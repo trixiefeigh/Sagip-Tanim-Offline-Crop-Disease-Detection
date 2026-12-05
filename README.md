@@ -142,18 +142,7 @@ The checks are applied in this order. A photo counts as not a crop when the mode
 The confidence is the best match among the chosen crop's labels. It is not a measure of the model's accuracy.
 
 ---
-<a id="overview"></a>
-## 👥 VIII. Team Members and Roles
 
-| Name | Role | Main responsibilities |
-|---|---|---|
-| Trixie Feigh Sanchez | Project Leader, System/Design Lead | Planning, check-ins, Requirements, UML, class design, screens, communication with the instructor |
-| Jex Maralit | Lead Programmer | Java classes, model integration, OOP implementation |
-| Kian Sacopon | Documentation | README, testing documentation, screenshots, disease content |
-
-Roles are not exclusive. Every member also contributes technical work.
-
----
 <a id="overview"></a>
 ## 🧩 IX. OOP Concepts Demonstrated
 
