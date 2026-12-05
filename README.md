@@ -110,19 +110,9 @@ Farmers often struggle to identify crop diseases due to limited access to expert
 
 ### How It Works
 
-```mermaid
-flowchart LR
-    A(["Scan a Crop"]) --> B["Choose the crop or Auto"]
-    B --> C["Take or pick a photo"]
-    C --> D["Model checks it on the phone"]
-    D --> E{"Result"}
-    E --> F["🟢 Healthy"]
-    E --> G["🔴 Disease found"]
-    E --> H["🟡 Not sure"]
-    E --> I["⚪ Not a recognized crop"]
-    F --> J[("History")]
-    G --> J
-```
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d0a940d4-4ec1-43b8-8c2e-dd5d4c1a079d" width="100%" alt="Project Flowchart">
+</p>
 
 ---
 
