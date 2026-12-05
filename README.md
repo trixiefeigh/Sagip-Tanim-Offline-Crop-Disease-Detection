@@ -331,6 +331,7 @@ Download: https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detect
 - Disease recommendations still need to be verified by an agriculturist. 
 - Tested on an OPPO A5i (Android 14).
 - Limited training datasets may affect detection accuracy.
+- Limited crop selection.
   
 ---
 
