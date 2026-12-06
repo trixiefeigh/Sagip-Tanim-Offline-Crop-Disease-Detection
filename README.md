@@ -168,8 +168,17 @@ The checks are applied in this order. A photo counts as not a crop when the mode
 
 The confidence is the best match among the chosen crop's labels. It is not a measure of the model's accuracy.
 
----
+## 👥 VIII. Team Members and Roles
 
+| Name | Role | Main responsibilities |
+|---|---|---|
+| Jex Maralit | Model Lead | Crop selection, planning, model training and ONNX integration, suggesting app features |
+| Kian Sacopon | Documentation | README, UML, testing documentation, screenshots, disease content |
+| Trixie Feigh Sanchez | Project Leader, Lead Programmer, System/Design Lead | Java classes, OOP implementation, class and system design, screens |
+
+Roles are not exclusive. Every member also contributes technical work.
+
+---
 <a id="overview"></a>
 ## 🧩 IX. OOP and Java Concepts Demonstrated
 
@@ -407,6 +416,8 @@ License: CC BY 4.0
 
 - https://www.kaggle.com/datasets/gettingintoml/zambali-rice-dataset-v3-1
 
-License: Apache License 2.0
+## Our Instructor
 
----
+We sincerely thank our OOP 101 instructor, **Prof. Glenn Guinoban**, for the guidance, feedback, and encouragement throughout the 1st Semester AY 2026-2027. The lessons on abstraction, encapsulation, inheritance, and polymorphism shaped how Sagip Tanim was designed and built, and the project requirements pushed us to turn those concepts into a working application for farmers.
+
+License: Apache License 2.0
