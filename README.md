@@ -181,9 +181,9 @@ The confidence is the best match among the chosen crop's labels. It is not a mea
 
 | Name | Role | Main responsibilities |
 |---|---|---|
-| Jex Maralit | Model Lead | Crop selection, planning, model training and ONNX integration, suggesting app features |
-| Kian Sacopon | Documentation | README, UML, testing documentation, screenshots, disease content |
-| Trixie Feigh Sanchez | Project Leader, Lead Programmer, System/Design Lead | Java classes, OOP implementation, class and system design, screens |
+| Jex Maralit | Model Lead | Crop selection, planning, model training and ONNX integration, OOP implementation support, suggesting app features |
+| Kian Sacopon | Documentation | README, UML, testing documentation, screenshots, disease content, Java programming support |
+| Trixie Feigh Sanchez | Project Leader, Lead Programmer, System/Design Lead | Planning, check-ins, Java classes, OOP implementation, class and system design, screens |
 
 Roles are not exclusive. Every member also contributes technical work.
 
