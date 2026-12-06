@@ -12,7 +12,7 @@
 [![Overview](https://img.shields.io/badge/Overview-24292F?style=for-the-badge&logo=bookstack&logoColor=7BA33F)](#-overview)
 [![Features](https://img.shields.io/badge/Features-24292F?style=for-the-badge&logo=sparkles&logoColor=7BA33F)](#-vi-main-features)
 [![OOP Concepts](https://img.shields.io/badge/OOP_&_Java-24292F?style=for-the-badge&logo=openjdk&logoColor=7BA33F)](#-ix-oop-and-java-concepts-demonstrated)
-[![Download](https://img.shields.io/badge/Download_APK-2F4A28?style=for-the-badge&logo=android&logoColor=white)](#-x-application)
+[![Download](https://img.shields.io/badge/Download_APK-2F4A28?style=for-the-badge&logo=android&logoColor=white)](https://github.com/trixiefeigh/Sagip-Tanim-Offline-Crop-Disease-Detection/releases/download/v1.0.0/sagip_tanim.apk)
 [![Team](https://img.shields.io/badge/Team-24292F?style=for-the-badge&logo=github&logoColor=7BA33F)](#-viii-team-members-and-roles)
  
 </div>
