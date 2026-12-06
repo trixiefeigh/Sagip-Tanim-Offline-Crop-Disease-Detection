@@ -1,6 +1,8 @@
 <div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F4A28,100:7BA33F&height=220&section=header&text=Sagip%20Tanim&fontSize=70&fontColor=F5F8EC&fontAlignY=38&desc=Offline%20Crop%20Disease%20Detection&descSize=20&descAlignY=60" alt="Sagip Tanim: Offline Crop Disease Detection" width="100%">
+
+<img width="6000" height="1875" alt="headersagiptanim" src="https://github.com/user-attachments/assets/ae787901-0928-4ec1-8dfe-ab61b96e7350" />
+
+
  
 🌾 **Rice** &nbsp;&nbsp; 🥥 **Coconut** &nbsp;&nbsp; 🍈 **Guava** &nbsp;&nbsp; 🍋 **Kalamansi** &nbsp;&nbsp; 🍌 **Banana**
  
