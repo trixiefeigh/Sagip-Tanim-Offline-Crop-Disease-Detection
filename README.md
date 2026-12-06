@@ -3,10 +3,17 @@
 <img width="6000" height="1875" alt="headersagiptanim" src="https://github.com/user-attachments/assets/ae787901-0928-4ec1-8dfe-ab61b96e7350" />
 
 
- 
-🌾 **Rice** &nbsp;&nbsp; 🥥 **Coconut** &nbsp;&nbsp; 🍈 **Guava** &nbsp;&nbsp; 🍋 **Kalamansi** &nbsp;&nbsp; 🍌 **Banana**
- 
-[Overview](#-overview) &nbsp;&bull;&nbsp; [Features](#-vi-main-features) &nbsp;&bull;&nbsp; [OOP and Java Concepts](#-ix-oop-and-java-concepts-demonstrated) &nbsp;&bull;&nbsp; [How to Run](#-x-application) &nbsp;&bull;&nbsp; [Team](#-viii-team-members-and-roles)
+<p>
+  
+ <strong>*SUPPORTED CROPS*</strong><br>
+  🌾 Rice &nbsp;&bull;&nbsp; 🥥 Coconut &nbsp;&bull;&nbsp; 🍈 Guava &nbsp;&bull;&nbsp; 🍋 Kalamansi &nbsp;&bull;&nbsp; 🍌 Banana
+</p>
+
+[![Overview](https://img.shields.io/badge/Overview-24292F?style=for-the-badge&logo=bookstack&logoColor=7BA33F)](#-overview)
+[![Features](https://img.shields.io/badge/Features-24292F?style=for-the-badge&logo=sparkles&logoColor=7BA33F)](#-vi-main-features)
+[![OOP Concepts](https://img.shields.io/badge/OOP_&_Java-24292F?style=for-the-badge&logo=openjdk&logoColor=7BA33F)](#-ix-oop-and-java-concepts-demonstrated)
+[![Download](https://img.shields.io/badge/Download_APK-2F4A28?style=for-the-badge&logo=android&logoColor=white)](#-x-application)
+[![Team](https://img.shields.io/badge/Team-24292F?style=for-the-badge&logo=github&logoColor=7BA33F)](#-viii-team-members-and-roles)
  
 </div>
  
