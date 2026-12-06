@@ -4,7 +4,7 @@
  
 🌾 **Rice** &nbsp;&nbsp; 🥥 **Coconut** &nbsp;&nbsp; 🍈 **Guava** &nbsp;&nbsp; 🍋 **Kalamansi** &nbsp;&nbsp; 🍌 **Banana**
  
- [Overview](#-overview) &nbsp;&bull;&nbsp; [Features](#-vi-main-features) &nbsp;&bull;&nbsp; [OOP Concepts](#-ix-oop-concepts-demonstrated) &nbsp;&bull;&nbsp; [How to Run](#-x-application) &nbsp;&bull;&nbsp; [Team](#-viii-team-members-and-roles)
+[Overview](#-overview) &nbsp;&bull;&nbsp; [Features](#-vi-main-features) &nbsp;&bull;&nbsp; [OOP and Java Concepts](#-ix-oop-and-java-concepts-demonstrated) &nbsp;&bull;&nbsp; [How to Run](#-x-application) &nbsp;&bull;&nbsp; [Team](#-viii-team-members-and-roles)
  
 </div>
  
@@ -16,8 +16,6 @@
 **Sagip Tanim** is an Android application that identifies probable crop diseases from leaf photographs through on-device image analysis. It reports a confidence level and recommends appropriate actions without requiring an internet connection. It supports rice, coconut, guava, kalamansi, and banana, and was developed for OOP 101, 1st Semester AY 2026-2027.
  
 <!-- To add a picture here: click this line in the GitHub editor, then drag and drop your Home screenshot -->
- 
-**Team 13** 
  
 > Sagip Tanim provides preliminary guidance and does not replace a professional diagnosis. For serious outbreaks, consult the local agriculture office.
  
@@ -118,15 +116,44 @@ Farmers often struggle to identify crop diseases due to limited access to expert
 
 ## 🛠️ VII. Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Java 11 | Main language |
-| Android Studio and Gradle | Development and build tools |
-| AndroidX and Material Components | User interface |
-| ONNX Runtime for Android 1.27.0 | Runs the detection model offline |
-| JSON files | Disease information and scan history |
-| JUnit 4 | Unit tests |
+> Sagip Tanim has no server. **Backend** means the logic and AI that run on the phone, and **Frontend** means the screens the farmer sees.
 
+### ⚙️ Backend (on-device)
+
+![Java](https://img.shields.io/badge/Java-11-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-1.27.0-005CED?style=flat-square&logo=onnx&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-timm-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-storage-000000?style=flat-square&logo=json&logoColor=white)
+
+### 📱 Frontend (user interface)
+
+![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Material Components](https://img.shields.io/badge/Material_Components-Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white)
+![XML](https://img.shields.io/badge/XML-layouts-0060AC?style=flat-square)
+![Java](https://img.shields.io/badge/Java-Activities-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+### 🧰 Development Tools
+
+![Android Studio](https://img.shields.io/badge/Android_Studio-IDE-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-build-02303A?style=flat-square&logo=gradle&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-4-25A162?style=flat-square&logo=junit5&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-repository-181717?style=flat-square&logo=github&logoColor=white)
+
+| Layer | Category | Tool | Used for |
+|---|---|---|---|
+| **Backend** | Language | Java 11 | App logic and the OOP classes |
+| | On-device AI | ONNX Runtime for Android 1.27.0 | Runs the detection model without internet |
+| | Model | EfficientNet-B2 (PyTorch, timm), exported to ONNX | Crop and disease classification |
+| | Data storage | JSON files | Disease information and scan history |
+| | Image handling | Android Bitmap, AndroidX ExifInterface | Loading photos and fixing their rotation |
+| **Frontend** | Screens | Java Activities and XML layouts | Home, Scan, Result, History, Crop Guide, Disease Detail, Settings |
+| | UI components | AndroidX AppCompat, Material Components (Material 3) | Buttons, cards, chips, progress bars |
+| | Design | Custom green theme, Jost font | Look and feel of the app |
+| | Languages | Android string resources | English and Filipino |
+| **Tools** | IDE | Android Studio | Writing, running, and debugging the app |
+| | Build | Gradle | Building the app and managing libraries |
+| | Testing | JUnit 4 | Unit tests |
+| | Version control | Git and GitHub | Sharing and storing the code |
 
 ### How a Result Is Decided
 
@@ -144,14 +171,23 @@ The confidence is the best match among the chosen crop's labels. It is not a mea
 ---
 
 <a id="overview"></a>
-## 🧩 IX. OOP Concepts Demonstrated
+## 🧩 IX. OOP and Java Concepts Demonstrated
 
-| Principle | Where it is used |
+| Principle | How It Is Used in Sagip Tanim |
 |---|---|
-| **Abstraction** | `Crop`, `ScanResult`, and `BaseClassifier` are abstract classes. `DiseaseClassifier` and `ScanHistoryStore` are interfaces. |
-| **Encapsulation** | `Diagnosis`, `ScanRecord`, and `DiseaseInfo` use private final fields with getters. `Diagnosis` keeps confidence between 0 and 1. `DiagnosisPolicy` rejects invalid thresholds. |
-| **Inheritance** | `Rice`, `Coconut`, `Guava`, `Kalamansi`, and `Banana` extend `Crop`. `OnnxDiseaseClassifier` and `MockClassifier` extend `BaseClassifier`. `HealthyResult`, `DiseaseResult`, `UnsureResult`, and `NotCropResult` extend `ScanResult`. |
-| **Polymorphism** | Each result type answers the same calls (such as `getColorRes()` and `isSavedToHistory()`) differently. Screens use `DiseaseClassifier` without depending on the implementation. `classify()` is also overloaded. |
+| *User Input and Output* | The farmer picks a crop (or Auto) and takes or chooses a leaf photo. The app produces a result (Healthy, Disease found, Not sure, or Not a recognized crop) with a confidence level, the description, symptoms, and suggested actions. Scans are also saved in History. |
+| *Control Structures* | `if/else` decides the result in `ResultActivity` (not a crop, not sure, healthy, or disease). `switch` selects the status color and message per result and fixes photo orientation. `for` and `while` loops go through labels, scores, and records. |
+| *Input Validation* | The crop chips require one choice (`selectionRequired`), so the farmer can never scan without a selection. A photo is only processed if the camera or gallery actually returned one (`ok && cameraUri != null`, `uri != null`). A missing or unreadable photo shows an error message, and a photo that is not a crop is rejected as "Not a recognized crop". Results below 80% confidence or crop score are shown as "Not sure" and not saved. `Diagnosis` limits confidence to 0 to 1, and clearing History asks for confirmation first. |
+| *Classes and Objects* | Classes such as `Crop`, `Diagnosis`, `DiseaseInfo`, `ScanRecord`, `DiseaseRepository`, and `HistoryRepository` represent the main components of the app. Objects are created from these classes to hold crops, model results, disease information, and saved scans. |
+| *Methods* | Methods define the operations of the app, such as classifying a leaf photo (`classify()`), ranking the results (`rank()`), loading disease information (`find()`), saving and clearing scan history (`add()`, `clear()`), and getting a crop's photo tip (`getPhotoTipRes()`). |
+| *Encapsulation* | `Diagnosis`, `ScanRecord`, and `DiseaseInfo` keep their data in `private final` fields with getters. `Diagnosis` keeps confidence between 0 and 1, while `CropRegistry` and `HistoryRepository` hide their internal list and files. |
+| *Inheritance* | The crop classes `Banana`, `Calamansi`, `Coconut`, `Guava`, and `Rice` inherit from the `Crop` parent class. `OnnxDiseaseClassifier` and `MockClassifier` inherit shared classification behavior from `BaseClassifier`. |
+| *Polymorphism* | Each crop subclass provides its own `getDisplayNameRes()` and `getPhotoTipRes()`, and the Crop Guide works with the common `Crop` type. Screens use `DiseaseClassifier` without knowing which classifier is behind it. `rank()` is overridden and `classify()` is overloaded. |
+| *Abstraction* | `Crop` and `BaseClassifier` are abstract classes, and `DiseaseClassifier` is an interface that states what any classifier can do. `BaseClassifier` fixes the common steps while each subclass defines how scores are produced with `predict()`. |
+| *Enums and Nested Classes* | The enum `State` represents the four results: Healthy, Disease found, Not sure, and Not a recognized crop. Nested classes such as `Outcome` in `ResultActivity` and `Step` in `TourOverlay` group data used only by their parent class. |
+| *Constructors, Static and Final* | `Diagnosis` chains its constructors with `this(...)`. Constants such as `MAX_RECORDS` and the 80% thresholds are `static final`. Utility classes (`Ui`, `Anim`, `ImageUtils`, `AssetPhotos`) are `final` with private constructors, so they cannot be extended or created. |
+| *Exception Handling* | `try/catch`, multi-catch, `throws`, and try-with-resources handle missing photos, unreadable files, and invalid JSON. If a photo cannot be read, the result screen shows an error message instead of crashing. |
+| *Data Handling* | Arrays such as `float[]` for the model's scores and `String[]` for label parts, and generic collections such as `List<Diagnosis>`, `List<Crop>`, `List<ScanRecord>`, and `Map<String, Float>` hold results, crops, and history. Sorting uses `Collections.sort` and lambda comparators. |
 
  
 All four pillars are applied in the Java code under `com.teamsi.cropdoctor`.
